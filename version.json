@@ -1,0 +1,15 @@
+{
+ "codigo": 41,
+ "version": "2.32",
+ "notas": [
+  "Arreglado: ya se pueden crear salas para cambiar cartas a distancia",
+  "Las salas solo se usan con wifi, para no gastar tus datos"
+ ],
+ "apps": {
+  "com.ksino.juego": {
+   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.32/KSINO.apk",
+   "bytes": 52640646,
+   "sha256": "7fc591f31b1dfa9b9491306f9538d68642eefe546313a2903ee2b3bde1bf62c9"
+  }
+ }
+}
