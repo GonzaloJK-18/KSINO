@@ -1,15 +1,16 @@
 {
- "codigo": 41,
- "version": "2.32",
+ "codigo": 43,
+ "version": "2.34",
  "notas": [
-  "Arreglado: ya se pueden crear salas para cambiar cartas a distancia",
-  "Las salas solo se usan con wifi, para no gastar tus datos"
+  "Subastas: cada hora una carta distinta, gana quien ofrezca más",
+  "Cada carta estrena una frase debajo de su nombre",
+  "Novedades en la pantalla de Paquetes"
  ],
  "apps": {
   "com.ksino.juego": {
-   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.32/KSINO.apk",
-   "bytes": 52640646,
-   "sha256": "7fc591f31b1dfa9b9491306f9538d68642eefe546313a2903ee2b3bde1bf62c9"
+   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.34/KSINO.apk",
+   "bytes": 52915542,
+   "sha256": "baa13b47d33a15d139b236e43a5ec1bf64933913cdb4a4dd79dce1f91330eb31"
   }
  }
 }
