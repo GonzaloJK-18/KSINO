@@ -1,0 +1,192 @@
+{
+ "anuncios": [
+  {
+   "id": "240-look",
+   "img": "coleccion-1.webp",
+   "f": "#0c1f1c",
+   "y": 22,
+   "ve": "album",
+   "es": {
+    "corto": "KSINO se renueva",
+    "tit": "KSINO estrena imagen",
+    "txt": "Barras, iconos, Tienda y Colección nuevas. Ahora puedes buscar una carta, filtrar por edición o rareza y ver rápido cuáles te faltan.",
+    "boton": "Ver mi colección",
+    "alt": "Cartas de la colección con distintas ediciones"
+   },
+   "en": {
+    "corto": "A fresh look",
+    "tit": "KSINO has a new look",
+    "txt": "New bars, icons, Shop and Collection. You can now search for a card, filter by edition or rarity and quickly see which ones you're missing.",
+    "boton": "See my collection",
+    "alt": "Collection cards with different editions"
+   }
+  },
+  {
+   "id": "240-mano",
+   "img": "anu6.webp",
+   "f": "#0f4a38",
+   "y": 46,
+   "ve": "junta",
+   "es": {
+    "corto": "Mejor mano",
+    "tit": "Nuevo juego: Mejor mano",
+    "txt": "Recibes 8 cartas de tu baraja, tienes 3 descartes y armas la mejor jugada de hasta 5. Gana quien se lleve 3 rondas. En La mesa hay una guía para aprender.",
+    "boton": "Ir a La mesa",
+    "alt": "Una escalera real en abanico"
+   },
+   "en": {
+    "corto": "Best hand",
+    "tit": "New game: Best hand",
+    "txt": "You get 8 cards from your deck and 3 discards to make the best hand of up to 5. First to win 3 rounds. There's a guide at The table to learn how.",
+    "boton": "Go to The table",
+    "alt": "A royal flush in a fan"
+   }
+  },
+  {
+   "id": "240-blackjack",
+   "img": "anu1.webp",
+   "f": "#5a1230",
+   "y": 20,
+   "ve": "junta",
+   "es": {
+    "corto": "¡Blackjack!",
+    "tit": "Blackjack contra tus amigos",
+    "txt": "Siéntate con alguien en La mesa, cerca o a distancia, y rétalo. Cada quien juega con su propia baraja. ¿Solo quieres pasar el rato? Elige amistosa.",
+    "boton": "Ir a La mesa",
+    "alt": "Dos comodines frente a frente en un duelo"
+   },
+   "en": {
+    "corto": "Blackjack!",
+    "tit": "Blackjack against your friends",
+    "txt": "Sit down with someone at The table, near or far, and challenge them. Everyone plays with their own deck. Just want to hang out? Choose friendly.",
+    "boton": "Go to The table",
+    "alt": "Two jokers facing off in a duel"
+   }
+  },
+  {
+   "id": "240-apuestas",
+   "img": "anu2.webp",
+   "f": "#4a0f24",
+   "y": 42,
+   "ve": "junta",
+   "es": {
+    "corto": "Apuesta tus cartas",
+    "tit": "Apuesta fichas o cartas",
+    "txt": "Pongan los dos la misma cantidad de fichas o una carta cada quien, y el ganador se lleva todo. Si se corta la conexión, cada quien recupera lo suyo.",
+    "boton": "Ir a La mesa",
+    "alt": "Dos cartas sobre una pila de fichas"
+   },
+   "en": {
+    "corto": "Bet your cards",
+    "tit": "Bet chips or cards",
+    "txt": "Both put in the same chips or one card each, and the winner takes all. If the connection drops, everyone gets theirs back.",
+    "boton": "Go to The table",
+    "alt": "Two cards on a stack of chips"
+   }
+  },
+  {
+   "id": "240-torneo",
+   "img": "anu3.webp",
+   "f": "#3c0c24",
+   "y": 78,
+   "ve": "junta",
+   "es": {
+    "corto": "2 torneos por semana",
+    "tit": "Dos torneos cada semana",
+    "txt": "Uno de blackjack y otro de Mejor mano, contra la máquina y con 10 partidas al día en cada uno. El primer lugar se queda con la carta.",
+    "boton": "Ir a los torneos",
+    "alt": "El podio de un torneo"
+   },
+   "en": {
+    "corto": "2 weekly tournaments",
+    "tit": "Two tournaments every week",
+    "txt": "One of blackjack and one of Best hand, against the machine, with 10 games a day in each. First place keeps the card.",
+    "boton": "Go to tournaments",
+    "alt": "A tournament podium"
+   }
+  },
+  {
+   "id": "240-emotes",
+   "img": "anu5.webp",
+   "f": "#2a0f3a",
+   "y": 44,
+   "ve": "tienda",
+   "es": {
+    "corto": "Emotes",
+    "tit": "Búrlate con estilo",
+    "txt": "34 emotes para usar en tus partidas, algunos dorados, policromáticos, negativos o galaxia. Salen en la Tienda y en sus propios paquetes.",
+    "boton": "Ir a la Tienda",
+    "alt": "Emotes con distintos acabados"
+   },
+   "en": {
+    "corto": "Emotes",
+    "tit": "Tease with style",
+    "txt": "34 emotes to use in your games, some gold, polychrome, negative or galaxy. Found in the Shop and in their own packs.",
+    "boton": "Go to the Shop",
+    "alt": "Emotes with different finishes"
+   }
+  },
+  {
+   "id": "240-ritual",
+   "img": "rituales-1.webp",
+   "f": "#4a0418",
+   "y": 50,
+   "es": {
+    "corto": "Rituales con vida",
+    "tit": "Los rituales cobraron vida",
+    "txt": "¿Te salió una carta maldita? Prende las velas, cumple lo que pide y mira cómo se rompe la maldición.",
+    "boton": "",
+    "alt": "Una carta maldita en el centro de un círculo con velas"
+   },
+   "en": {
+    "corto": "Living rituals",
+    "tit": "Rituals came to life",
+    "txt": "Got a cursed card? Light the candles, give it what it wants and watch the curse break.",
+    "boton": "",
+    "alt": "A cursed card in the middle of a circle of candles"
+   }
+  },
+  {
+   "id": "240-ajustes",
+   "img": "ajustes-1.webp",
+   "f": "#2c1660",
+   "y": 0,
+   "ve": "cfg",
+   "es": {
+    "corto": "A tu manera",
+    "tit": "Configuración nueva",
+    "txt": "Toca el engrane para mover la música y los efectos por separado, elegir tus avisos y jugar en español o en inglés.",
+    "boton": "Abrir Configuración",
+    "alt": "La pantalla de Configuración"
+   },
+   "en": {
+    "corto": "Your way",
+    "tit": "New Settings",
+    "txt": "Tap the gear to set music and effects separately, choose your alerts and play in English or Spanish.",
+    "boton": "Open Settings",
+    "alt": "The Settings screen"
+   }
+  },
+  {
+   "id": "240-perfil",
+   "img": "anu4.webp",
+   "f": "#4a0f24",
+   "y": 27,
+   "ve": "perfil",
+   "es": {
+    "corto": "Crea tu perfil",
+    "tit": "Tu nombre y tu comodín",
+    "txt": "Elige como imagen cualquier comodín que ya tengas y ponte nombre. Así te conocen en La mesa, la subasta y los torneos.",
+    "boton": "Abrir mi perfil",
+    "alt": "El perfil con varios comodines para elegir"
+   },
+   "en": {
+    "corto": "Create your profile",
+    "tit": "Your name and your joker",
+    "txt": "Choose any joker you own as your picture and set a name. That's how you're known at The table, the auction and the tournaments.",
+    "boton": "Open my profile",
+    "alt": "The profile with several jokers to choose from"
+   }
+  }
+ ]
+}
