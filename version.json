@@ -1,16 +1,16 @@
 {
- "codigo": 43,
- "version": "2.34",
+ "codigo": 44,
+ "version": "2.35",
  "notas": [
-  "Subastas: cada hora una carta distinta, gana quien ofrezca más",
-  "Cada carta estrena una frase debajo de su nombre",
-  "Novedades en la pantalla de Paquetes"
+  "Paquetes de monedas: el Creador ya puede mandarte dinero para la subasta",
+  "Cuidado con la última carta de algunos regalos",
+  "Las actualizaciones ahora llegan al abrir el juego, con sorpresa"
  ],
  "apps": {
   "com.ksino.juego": {
-   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.34/KSINO.apk",
-   "bytes": 52915542,
-   "sha256": "baa13b47d33a15d139b236e43a5ec1bf64933913cdb4a4dd79dce1f91330eb31"
+   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.35/KSINO.apk",
+   "bytes": 52919638,
+   "sha256": "49359a10af8357d98ad5694a07a3c68f9b46e1ac75687cf748ab7952564671b6"
   }
  }
 }
