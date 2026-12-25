@@ -1,29 +1,29 @@
 {
- "codigo": 53,
- "version": "2.44",
+ "codigo": 54,
+ "version": "2.45",
  "notas": [
+  "Los regalos del Creador ahora te llegan mientras juegas, sin cerrar la app",
   "Amigos: agrégalos con su ID, mira su vitrina e invítalos a tu mesa",
   "Regala una carta de tu colección, envuelta como tú quieras",
   "El doble de paquetes en cada reparto y en la Tienda, con probabilidades ajustadas",
   "Los legendarios te retan en los torneos, y en la práctica eliges a tu rival",
   "Abrirlos todos y Sacar todas: si de verdad tienes prisa",
-  "Todas: tu colección completa en una sola pestaña",
   "Paquetes del Creador y gominola con efectos nuevos, y la pantalla ya no se acerca al pellizcar"
  ],
  "notasEn": [
+  "Gifts from the Creator now arrive while you play, no need to restart",
   "Friends: add them by ID, see their showcase and invite them to your table",
   "Give a card from your collection, wrapped just the way you like",
   "Twice the packs in every delivery and in the Shop, with adjusted odds",
   "The legendaries challenge you in tournaments, and you pick your rival in practice",
   "Open them all and Reveal all: if you're really in a hurry",
-  "All: your whole collection in one tab",
   "New effects for Creator packs and gummy cards, and pinching no longer zooms the screen"
  ],
  "apps": {
   "com.ksino.juego": {
-   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.44/KSINO.apk",
-   "bytes": 53789202,
-   "sha256": "8500ab3329bbee49282bcef41344d10a999424ff0e21e1990d5adc0f1859f607"
+   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.45/KSINO.apk",
+   "bytes": 53793298,
+   "sha256": "a967a34b73b2524b79223fdeb3900c3891df018b20bee8be2958b7e8ac83fca3"
   }
  }
 }
