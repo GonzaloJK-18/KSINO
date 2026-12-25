@@ -1,25 +1,23 @@
 {
- "codigo": 49,
- "version": "2.40",
+ "codigo": 50,
+ "version": "2.41",
  "notas": [
-  "Blackjack y Mejor mano contra tus amigos: amistoso, por fichas o por una carta",
-  "Dos torneos cada semana, con podio y carta para el primer lugar",
-  "34 emotes con acabados y sus propios paquetes",
-  "Colección con filtros, Tienda nueva y rituales animados",
-  "Configuración: volumen de música y efectos, y el juego en inglés"
+  "El tráiler empieza justo al terminar la entrada",
+  "Los anuncios vuelven a su lugar",
+  "Las cartas flotan en Tu baraja",
+  "Va más ligero y gasta menos batería, con la misma calidad"
  ],
  "notasEn": [
-  "Blackjack and Best hand against your friends: friendly, for chips or for a card",
-  "Two tournaments every week, with a podium and a card for first place",
-  "34 emotes with finishes and their own packs",
-  "Collection with filters, a new Shop and animated rituals",
-  "Settings: music and effects volume, and the game in English"
+  "The trailer starts right when the intro ends",
+  "News banners are back in place",
+  "Cards float in Your deck",
+  "Runs lighter and uses less battery, with the same quality"
  ],
  "apps": {
   "com.ksino.juego": {
-   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.40/KSINO.apk",
-   "bytes": 53608911,
-   "sha256": "da78c62541fff5c3e02d690b34949123206c89c8b6bcebf558cb0f6ac025d95f"
+   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.41/KSINO.apk",
+   "bytes": 53613007,
+   "sha256": "ec9401fa6bfb29304018b0d7db3b6342287b5854879f5472c0002e0108e0ea72"
   }
  }
 }
