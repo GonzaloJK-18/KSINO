@@ -1,16 +1,16 @@
 {
- "codigo": 45,
- "version": "2.36",
+ "codigo": 46,
+ "version": "2.37",
  "notas": [
-  "Tus monedas ahora son fichas de casino, en 3D y con brillo de plástico",
-  "La ficha de arriba gira de vez en cuando y cada vez que ganas o gastas",
-  "Los regalos de dinero se deshacen en fichas"
+  "Nueva edición: Lienzo. Cartas pintadas al óleo con marco tallado, la segunda más rara",
+  "El tráiler EN LÍNEA se ve una vez al abrir el juego, con wifi",
+  "Lienzo llega a los anuncios de la entrada"
  ],
  "apps": {
   "com.ksino.juego": {
-   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.36/KSINO.apk",
-   "bytes": 52919638,
-   "sha256": "f66ef5313417b24df56eaee72e5dbaae70a1090431db6caec6dd43cb0ef79f57"
+   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.37/KSINO.apk",
+   "bytes": 52993502,
+   "sha256": "98ddbe9d9f81f707529894ed4f80ffe3dc6a98fec5b3f8d5248031446f5fb06c"
   }
  }
 }
