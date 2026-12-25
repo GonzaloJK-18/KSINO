@@ -1,16 +1,25 @@
 {
- "codigo": 46,
- "version": "2.37",
+ "codigo": 49,
+ "version": "2.40",
  "notas": [
-  "Nueva edición: Lienzo. Cartas pintadas al óleo con marco tallado, la segunda más rara",
-  "El tráiler EN LÍNEA se ve una vez al abrir el juego, con wifi",
-  "Lienzo llega a los anuncios de la entrada"
+  "Blackjack y Mejor mano contra tus amigos: amistoso, por fichas o por una carta",
+  "Dos torneos cada semana, con podio y carta para el primer lugar",
+  "34 emotes con acabados y sus propios paquetes",
+  "Colección con filtros, Tienda nueva y rituales animados",
+  "Configuración: volumen de música y efectos, y el juego en inglés"
+ ],
+ "notasEn": [
+  "Blackjack and Best hand against your friends: friendly, for chips or for a card",
+  "Two tournaments every week, with a podium and a card for first place",
+  "34 emotes with finishes and their own packs",
+  "Collection with filters, a new Shop and animated rituals",
+  "Settings: music and effects volume, and the game in English"
  ],
  "apps": {
   "com.ksino.juego": {
-   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.37/KSINO.apk",
-   "bytes": 52993502,
-   "sha256": "98ddbe9d9f81f707529894ed4f80ffe3dc6a98fec5b3f8d5248031446f5fb06c"
+   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.40/KSINO.apk",
+   "bytes": 53608911,
+   "sha256": "da78c62541fff5c3e02d690b34949123206c89c8b6bcebf558cb0f6ac025d95f"
   }
  }
 }
