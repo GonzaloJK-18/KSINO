@@ -1,23 +1,25 @@
 {
- "codigo": 50,
- "version": "2.41",
+ "codigo": 52,
+ "version": "2.43",
  "notas": [
-  "El tráiler empieza justo al terminar la entrada",
-  "Los anuncios vuelven a su lugar",
-  "Las cartas flotan en Tu baraja",
-  "Va más ligero y gasta menos batería, con la misma calidad"
+  "Mucho más fluido, con la misma calidad",
+  "Las grietas del paquete muestran cuánto falta para entrar",
+  "Tus emotes flotan, y los nuevos salen marcados",
+  "La entrada siempre revisa si hay versión nueva",
+  "Vuelve a verse el tráiler Escalera Real"
  ],
  "notasEn": [
-  "The trailer starts right when the intro ends",
-  "News banners are back in place",
-  "Cards float in Your deck",
-  "Runs lighter and uses less battery, with the same quality"
+  "Much smoother, with the same quality",
+  "The cracks on the pack show how much is left to load",
+  "Your emotes float, and new ones are marked",
+  "The intro always checks for a new version",
+  "The Royal Flush trailer plays once more"
  ],
  "apps": {
   "com.ksino.juego": {
-   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.41/KSINO.apk",
-   "bytes": 53613007,
-   "sha256": "ec9401fa6bfb29304018b0d7db3b6342287b5854879f5472c0002e0108e0ea72"
+   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.43/KSINO.apk",
+   "bytes": 53621199,
+   "sha256": "93f96f78569430f0e6ef894c16103f13ddb753bc590e828d1df6f3dd4f324047"
   }
  }
 }
