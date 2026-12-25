@@ -1,24 +1,69 @@
 {
  "anuncios": [
   {
-   "id": "240-look",
-   "img": "coleccion-1.webp",
-   "f": "#0c1f1c",
-   "y": 22,
-   "ve": "album",
+   "id": "244-amigos",
+   "img": "regalos-1.webp",
+   "f": "#4a1236",
+   "y": 62,
+   "ve": "amigos",
+   "min": "2.44",
    "es": {
-    "corto": "KSINO se renueva",
-    "tit": "KSINO estrena imagen",
-    "txt": "Barras, iconos, Tienda y Colección nuevas. Ahora puedes buscar una carta, filtrar por edición o rareza y ver rápido cuáles te faltan.",
-    "boton": "Ver mi colección",
-    "alt": "Cartas de la colección con distintas ediciones"
+    "corto": "Regala a tus amigos",
+    "tit": "Ya puedes tener amigos",
+    "txt": "Agrégalos con su ID, mira su vitrina e invítalos a tu mesa. Y una vez al mes, regálale a cada uno una carta de tu colección: tú eliges la envoltura, el acabado y el mensaje.",
+    "boton": "Ir a Amigos",
+    "alt": "Paquetes de regalo con moño y sello"
    },
    "en": {
-    "corto": "A fresh look",
-    "tit": "KSINO has a new look",
-    "txt": "New bars, icons, Shop and Collection. You can now search for a card, filter by edition or rarity and quickly see which ones you're missing.",
-    "boton": "See my collection",
-    "alt": "Collection cards with different editions"
+    "corto": "Gifts for your friends",
+    "tit": "Friends are here",
+    "txt": "Add them by ID, see their showcase and invite them to your table. And once a month, give each one a card from your collection: you pick the wrapping, the finish and the message.",
+    "boton": "Go to Friends",
+    "alt": "Gift packs with bows and seals"
+   }
+  },
+  {
+   "id": "244-legendarios",
+   "img": "legendarios-1.webp",
+   "f": "#0f4a38",
+   "y": 30,
+   "ve": "junta",
+   "min": "2.44",
+   "es": {
+    "corto": "Los legendarios te retan",
+    "tit": "Los legendarios te retan",
+    "txt": "En cada partida de torneo te toca uno al azar: Canio, Triboulet, Yorick, Chicot o Perkeo. Cada uno juega a su manera y tiene mucho que decir. En la práctica, tú eliges a quién retar.",
+    "boton": "Ir a La mesa",
+    "alt": "Los cinco comodines legendarios"
+   },
+   "en": {
+    "corto": "Legendary challengers",
+    "tit": "The legendaries challenge you",
+    "txt": "Every tournament game pits you against a random one: Canio, Triboulet, Yorick, Chicot or Perkeo. Each plays their own way and has plenty to say. In practice, you choose who to challenge.",
+    "boton": "Go to The table",
+    "alt": "The five legendary jokers"
+   }
+  },
+  {
+   "id": "244-doble",
+   "img": "doble-1.webp",
+   "f": "#5a1c14",
+   "y": 45,
+   "ve": "sobres",
+   "min": "2.44",
+   "es": {
+    "corto": "El doble de paquetes",
+    "tit": "El doble de paquetes",
+    "txt": "Ahora llegan 6 paquetes a las 10 AM y 6 a las 5 PM, y la Tienda ofrece otros 6 distintos. Las cartas raras salen menos por paquete, pero como abres el doble, las encuentras igual o antes. Y si tienes prisa: Abrirlos todos.",
+    "boton": "Ver mis paquetes",
+    "alt": "Paquetes en abanico"
+   },
+   "en": {
+    "corto": "Twice the packs",
+    "tit": "Twice the packs",
+    "txt": "6 packs now arrive at 10 AM and 6 more at 5 PM, and the Shop offers another 6 different ones. Rare cards show up less per pack, but since you open twice as many, you'll find them just as soon or sooner. In a hurry? Open them all.",
+    "boton": "See my packs",
+    "alt": "Packs in a fan"
    }
   },
   {
@@ -85,27 +130,6 @@
    }
   },
   {
-   "id": "240-torneo",
-   "img": "anu3.webp",
-   "f": "#3c0c24",
-   "y": 78,
-   "ve": "junta",
-   "es": {
-    "corto": "2 torneos por semana",
-    "tit": "Dos torneos cada semana",
-    "txt": "Uno de blackjack y otro de Mejor mano, contra la máquina y con 10 partidas al día en cada uno. El primer lugar se queda con la carta.",
-    "boton": "Ir a los torneos",
-    "alt": "El podio de un torneo"
-   },
-   "en": {
-    "corto": "2 weekly tournaments",
-    "tit": "Two tournaments every week",
-    "txt": "One of blackjack and one of Best hand, against the machine, with 10 games a day in each. First place keeps the card.",
-    "boton": "Go to tournaments",
-    "alt": "A tournament podium"
-   }
-  },
-  {
    "id": "240-emotes",
    "img": "anu5.webp",
    "f": "#2a0f3a",
@@ -144,27 +168,6 @@
     "txt": "Got a cursed card? Light the candles, give it what it wants and watch the curse break.",
     "boton": "",
     "alt": "A cursed card in the middle of a circle of candles"
-   }
-  },
-  {
-   "id": "240-ajustes",
-   "img": "ajustes-1.webp",
-   "f": "#2c1660",
-   "y": 0,
-   "ve": "cfg",
-   "es": {
-    "corto": "A tu manera",
-    "tit": "Configuración nueva",
-    "txt": "Toca el engrane para mover la música y los efectos por separado, elegir tus avisos y jugar en español o en inglés.",
-    "boton": "Abrir Configuración",
-    "alt": "La pantalla de Configuración"
-   },
-   "en": {
-    "corto": "Your way",
-    "tit": "New Settings",
-    "txt": "Tap the gear to set music and effects separately, choose your alerts and play in English or Spanish.",
-    "boton": "Open Settings",
-    "alt": "The Settings screen"
    }
   },
   {

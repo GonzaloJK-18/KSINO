@@ -1,25 +1,29 @@
 {
- "codigo": 52,
- "version": "2.43",
+ "codigo": 53,
+ "version": "2.44",
  "notas": [
-  "Mucho más fluido, con la misma calidad",
-  "Las grietas del paquete muestran cuánto falta para entrar",
-  "Tus emotes flotan, y los nuevos salen marcados",
-  "La entrada siempre revisa si hay versión nueva",
-  "Vuelve a verse el tráiler Escalera Real"
+  "Amigos: agrégalos con su ID, mira su vitrina e invítalos a tu mesa",
+  "Regala una carta de tu colección, envuelta como tú quieras",
+  "El doble de paquetes en cada reparto y en la Tienda, con probabilidades ajustadas",
+  "Los legendarios te retan en los torneos, y en la práctica eliges a tu rival",
+  "Abrirlos todos y Sacar todas: si de verdad tienes prisa",
+  "Todas: tu colección completa en una sola pestaña",
+  "Paquetes del Creador y gominola con efectos nuevos, y la pantalla ya no se acerca al pellizcar"
  ],
  "notasEn": [
-  "Much smoother, with the same quality",
-  "The cracks on the pack show how much is left to load",
-  "Your emotes float, and new ones are marked",
-  "The intro always checks for a new version",
-  "The Royal Flush trailer plays once more"
+  "Friends: add them by ID, see their showcase and invite them to your table",
+  "Give a card from your collection, wrapped just the way you like",
+  "Twice the packs in every delivery and in the Shop, with adjusted odds",
+  "The legendaries challenge you in tournaments, and you pick your rival in practice",
+  "Open them all and Reveal all: if you're really in a hurry",
+  "All: your whole collection in one tab",
+  "New effects for Creator packs and gummy cards, and pinching no longer zooms the screen"
  ],
  "apps": {
   "com.ksino.juego": {
-   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.43/KSINO.apk",
-   "bytes": 53621199,
-   "sha256": "93f96f78569430f0e6ef894c16103f13ddb753bc590e828d1df6f3dd4f324047"
+   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.44/KSINO.apk",
+   "bytes": 53789202,
+   "sha256": "8500ab3329bbee49282bcef41344d10a999424ff0e21e1990d5adc0f1859f607"
   }
  }
 }
