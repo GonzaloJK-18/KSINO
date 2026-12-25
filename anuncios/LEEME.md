@@ -8,7 +8,7 @@ Cada anuncio lleva:
 - `img`: el nombre de la imagen, guardada en esta carpeta (`.webp`, `.png` o `.jpg`, de menos de 1.5 MB, casi cuadrada). Para cambiar una imagen, súbela con **otro nombre**.
 - `y`: qué parte de la imagen se ve en la franja, de 0 (arriba) a 100 (abajo).
 - `f`: color de fondo de la franja, como `#4a0f24`.
-- `ve`: a dónde lleva el botón: `sobres`, `album`, `vitrina`, `junta`, `tienda`, `perfil` o `cfg`. Sin `ve` no hay botón.
+- `ve`: a dónde lleva el botón: `sobres`, `album`, `vitrina`, `junta`, `tienda`, `amigos` (desde la 2.44), `perfil` o `cfg`. Sin `ve` no hay botón.
 - `es` y `en`: los textos. `corto` va en la franja (hasta 26 letras); `tit`, `txt` y `boton`, al abrirlo.
 
 Opcionales:
