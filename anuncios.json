@@ -1,79 +1,71 @@
 {
  "anuncios": [
   {
-   "id": "p250-navidad",
+   "id": "250-navidad",
    "img": "navidad-2.webp",
    "f": "#2a2a66",
    "y": 38,
-   "hasta": "2026-12-27T06:00:00Z",
+   "ve": "jardin",
+   "min": "2.50",
+   "hasta": "2027-01-07T06:00:00Z",
    "es": {
-    "corto": "Esta noche: Navidad",
-    "tit": "La Navidad llega a KSINO esta noche",
-    "txt": "Va a nevar en KSINO. Con la próxima actualización habrá una piñata cada día, y adentro viene una edición que nadie ha visto. Afina tu puntería: llega esta noche.",
-    "alt": "Una piñata de siete picos bajo la nieve"
+    "corto": "Llegó la Navidad",
+    "tit": "Hay piñata todos los días",
+    "txt": "Rompe una piñata al día y quédate con lo que trae: siempre hay una carta Escarcha, la edición nueva de Navidad. Son nueve y la última trae el premio grande. Termina el 6 de enero.",
+    "alt": "Una piñata de siete picos bajo la nieve",
+    "boton": "Romper mi piñata"
    },
    "en": {
-    "corto": "Tonight: Christmas",
-    "tit": "Christmas comes to KSINO tonight",
-    "txt": "Snow is coming to KSINO. The next update brings a piñata every day, with an edition nobody has seen inside. Practice your swing: it arrives tonight.",
-    "alt": "A seven-pointed piñata in the snow"
+    "corto": "Christmas is here",
+    "tit": "A piñata every day",
+    "txt": "Break one piñata a day and keep what's inside: there's always a Frost card, the new Christmas edition. There are nine, and the last one holds the big prize. Ends January 6.",
+    "alt": "A seven-pointed piñata in the snow",
+    "boton": "Break my piñata"
    }
   },
   {
-   "id": "p250-regalo",
+   "id": "250-regalo",
    "img": "regalo-2.webp",
    "f": "#1d3a7a",
    "y": 44,
-   "hasta": "2026-12-27T06:00:00Z",
+   "ve": "tienda",
+   "min": "2.50",
+   "hasta": "2027-01-07T06:00:00Z",
    "es": {
     "corto": "Hay un regalo para ti",
-    "tit": "Uno para cada quien",
-    "txt": "Cuando actualices, pasa por la Tienda: habrá un regalo de Navidad esperándote. Es gratis, uno por jugador, y todas sus cartas vienen con buena edición.",
-    "alt": "Tres paquetes de regalo de Navidad"
+    "tit": "Tu regalo de Navidad",
+    "txt": "Te está esperando en la Tienda. Es gratis, uno por jugador, y sus 3 cartas vienen con buena edición. Y vuelve a pasar en Año Nuevo.",
+    "alt": "Tres paquetes de regalo de Navidad",
+    "boton": "Ir por mi regalo"
    },
    "en": {
     "corto": "There's a gift for you",
-    "tit": "One for everyone",
-    "txt": "Once you update, stop by the Shop: a Christmas gift will be waiting for you. It's free, one per player, and every card inside comes in a good edition.",
-    "alt": "Three Christmas gift packs"
+    "tit": "Your Christmas gift",
+    "txt": "It's waiting for you in the Shop. It's free, one per player, and its 3 cards come in a good edition. And stop by again at New Year's.",
+    "alt": "Three Christmas gift packs",
+    "boton": "Get my gift"
    }
   },
   {
-   "id": "p250-jimbo",
-   "img": "jimbo-2.webp",
-   "f": "#16305e",
-   "y": 40,
-   "hasta": "2026-12-27T06:00:00Z",
-   "es": {
-    "corto": "Jimbo te quiere ver",
-    "tit": "Jimbo tiene algo que enseñarte",
-    "txt": "KSINO ha cambiado mucho, y Jimbo quiere darte un paseo en persona. Te espera en cuanto abras la nueva versión. Dice que esta vez no va a hacer trampa.",
-    "alt": "Jimbo te llama en secreto"
-   },
-   "en": {
-    "corto": "Jimbo wants to see you",
-    "tit": "Jimbo has something to show you",
-    "txt": "KSINO has changed a lot, and Jimbo wants to give you the tour himself. He'll be waiting when you open the new version. He says no cheating this time.",
-    "alt": "Jimbo calling you over"
-   }
-  },
-  {
-   "id": "p250-misterio",
+   "id": "250-misterio",
    "img": "misterio-2.webp",
    "f": "#2a1050",
    "y": 52,
-   "hasta": "2026-12-27T06:00:00Z",
+   "ve": "album",
+   "min": "2.50",
    "es": {
     "corto": "¿Qué esconde el «?»?",
     "tit": "Algo más viene en camino",
-    "txt": "Pronto verás cartas tapadas con un «?». No es un error. Cada una espera su momento, y KSINO va a cambiar cuando llegue. ¿Cuándo? Eso no te lo vamos a decir.",
-    "alt": "Cartas tapadas con un signo de interrogación"
+    "txt": "¿Viste cartas tapadas con un «?»? No es un error. Cada una espera su momento, y KSINO va a cambiar cuando llegue. ¿Cuándo? Eso no te lo vamos a decir.",
+    "alt": "Cartas tapadas con un signo de interrogación",
+    "boton": "Ver mi Colección"
    },
    "en": {
     "corto": "What's behind the \"?\"",
     "tit": "Something else is coming",
-    "txt": "Soon you'll see cards covered with a \"?\". It's not a bug. Each one is waiting for its moment, and KSINO will change when it comes. When? We're not telling.",
-    "alt": "Covered cards with a question mark"
+    "txt": "Seen the cards covered with a \"?\"? It's not a bug. Each one is waiting for its moment, and KSINO will change when it comes. When? We're not telling.",
+    "alt": "Covered cards with a question mark",
+    "boton": "See my Collection"
    }
   },
   {
@@ -203,6 +195,27 @@
     "txt": "Both put in the same chips or one card each, and the winner takes all. If the connection drops, everyone gets theirs back.",
     "boton": "Go to The table",
     "alt": "Two cards on a stack of chips"
+   }
+  },
+  {
+   "id": "240-emotes",
+   "img": "anu5.webp",
+   "f": "#2a0f3a",
+   "y": 44,
+   "ve": "tienda",
+   "es": {
+    "corto": "Emotes",
+    "tit": "Búrlate con estilo",
+    "txt": "34 emotes para usar en tus partidas, algunos dorados, policromáticos, negativos o galaxia. Salen en la Tienda y en sus propios paquetes.",
+    "boton": "Ir a la Tienda",
+    "alt": "Emotes con distintos acabados"
+   },
+   "en": {
+    "corto": "Emotes",
+    "tit": "Tease with style",
+    "txt": "34 emotes to use in your games, some gold, polychrome, negative or galaxy. Found in the Shop and in their own packs.",
+    "boton": "Go to the Shop",
+    "alt": "Emotes with different finishes"
    }
   }
  ]
