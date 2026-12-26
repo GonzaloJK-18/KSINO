@@ -1,29 +1,35 @@
 {
- "codigo": 54,
- "version": "2.45",
+ "codigo": 55,
+ "version": "2.50",
  "notas": [
-  "Los regalos del Creador ahora te llegan mientras juegas, sin cerrar la app",
-  "Amigos: agrégalos con su ID, mira su vitrina e invítalos a tu mesa",
-  "Regala una carta de tu colección, envuelta como tú quieras",
-  "El doble de paquetes en cada reparto y en la Tienda, con probabilidades ajustadas",
-  "Los legendarios te retan en los torneos, y en la práctica eliges a tu rival",
-  "Abrirlos todos y Sacar todas: si de verdad tienes prisa",
-  "Paquetes del Creador y gominola con efectos nuevos, y la pantalla ya no se acerca al pellizcar"
+  "Entrada nueva: Jimbo llega a saltos, y no viene solo",
+  "El comerciante nocturno estrena puesto, con su propia música. La noche del 25 viene con todos y se queda hasta la medianoche",
+  "El desafío del legendario: cada día uno distinto te espera en La mesa, con hasta $250 en premios y sin perder nada",
+  "Toca las cartas en la vitrina de tus amigos para verlas de cerca",
+  "Aviso de fotosensibilidad al abrir, y Sacar todas ahora reparte las cartas con calma, sin destellos",
+  "Navidad: una piñata al día y un regalo para cada jugador, hasta el 6 de enero",
+  "Una edición nueva, Escarcha, y otras tapadas con un signo de interrogación: cada una llegará en su momento",
+  "KSINO va a cambiar en ciertas fechas. ¿Cuáles? Ya lo verás",
+  "Jimbo te da un paseo por el juego la primera vez que entras",
+  "Tu perfil te ayuda a elegir un apodo para cuidar tu nombre real"
  ],
  "notasEn": [
-  "Gifts from the Creator now arrive while you play, no need to restart",
-  "Friends: add them by ID, see their showcase and invite them to your table",
-  "Give a card from your collection, wrapped just the way you like",
-  "Twice the packs in every delivery and in the Shop, with adjusted odds",
-  "The legendaries challenge you in tournaments, and you pick your rival in practice",
-  "Open them all and Reveal all: if you're really in a hurry",
-  "New effects for Creator packs and gummy cards, and pinching no longer zooms the screen"
+  "New opening: Jimbo comes hopping in, and he's not alone",
+  "The night merchant has his own stall now, with his own music. On the night of the 25th he visits everyone and stays until midnight",
+  "The legendary challenge: a different one waits at The table every day, with up to $250 in prizes and nothing to lose",
+  "Tap the cards in your friends' showcases to see them up close",
+  "Photosensitivity warning on launch, and Reveal all now deals the cards calmly, with no flashing",
+  "Christmas: a piñata a day and a gift for every player, until January 6",
+  "A new edition, Frost, and others covered with a question mark: each will arrive in its own time",
+  "KSINO will change on certain dates. Which ones? You'll see",
+  "Jimbo gives you a tour of the game the first time you open it",
+  "Your profile helps you pick a nickname to keep your real name private"
  ],
  "apps": {
   "com.ksino.juego": {
-   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.45/KSINO.apk",
-   "bytes": 53793298,
-   "sha256": "a967a34b73b2524b79223fdeb3900c3891df018b20bee8be2958b7e8ac83fca3"
+   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.50/KSINO.apk",
+   "bytes": 54186585,
+   "sha256": "d0f8cdcfe07b33b6e0b944f346132c6213ecffb88bd656037173eb8ca1cd38fd"
   }
  }
 }
