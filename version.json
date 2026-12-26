@@ -1,7 +1,8 @@
 {
- "codigo": 55,
- "version": "2.50",
+ "codigo": 56,
+ "version": "2.51",
  "notas": [
+  "El comerciante nocturno ahora se asoma en Paquetes para invitarte a su puesto. Tócalo y te lleva",
   "Entrada nueva: Jimbo llega a saltos, y no viene solo",
   "El comerciante nocturno estrena puesto, con su propia música. La noche del 25 viene con todos y se queda hasta la medianoche",
   "El desafío del legendario: cada día uno distinto te espera en La mesa, con hasta $250 en premios y sin perder nada",
@@ -14,6 +15,7 @@
   "Tu perfil te ayuda a elegir un apodo para cuidar tu nombre real"
  ],
  "notasEn": [
+  "The night merchant now peeks into Packs to invite you to his stall. Tap him and he'll take you there",
   "New opening: Jimbo comes hopping in, and he's not alone",
   "The night merchant has his own stall now, with his own music. On the night of the 25th he visits everyone and stays until midnight",
   "The legendary challenge: a different one waits at The table every day, with up to $250 in prizes and nothing to lose",
@@ -27,9 +29,9 @@
  ],
  "apps": {
   "com.ksino.juego": {
-   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.50/KSINO.apk",
-   "bytes": 54186585,
-   "sha256": "d0f8cdcfe07b33b6e0b944f346132c6213ecffb88bd656037173eb8ca1cd38fd"
+   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.51/KSINO.apk",
+   "bytes": 54190681,
+   "sha256": "ef01a9cd8d4de195c3588687e7dbcd29446e52a8867acd23e6e96238b3acc4b2"
   }
  }
 }
