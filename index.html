@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kleptomancia: la guarida de Klepto</title>
+<meta name="description" content="Kleptomancia es un juego gratis de Android para coleccionar cartas en pixel art. Descárgalo desde la guarida de Klepto.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://gonzalojk-18.github.io/KSINO/"><meta property="og:title" content="Kleptomancia: la guarida de Klepto"><meta property="og:description" content="Abre paquetes, junta cartas raras y presume lo que te tocó. Gratis para Android."><meta property="og:image" content="https://gonzalojk-18.github.io/KSINO/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1b0d2e"><link rel="icon" href="img/ficha.png">
+<style>
+/* La página es la guarida: se entra por la puerta y cada sección es un cuarto con su color. Lo memorable: el paquete que sí se abre. */
+@font-face{font-family:Jersey;src:url(jersey-15-latin-400-normal.woff2) format('woff2');font-display:swap}
+:root{color-scheme:dark;--noche:#1b0d2e;--vino:#5a1030;--fieltro:#0f4a3a;--oro:#ffc64a;--crema:#fff3d6;--rojo:#e8404f;--mad:#3a1c18}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--noche);color:var(--crema);font:400 clamp(21px,1.1vw + 11px,26px)/1.32 Jersey,'Trebuchet MS',sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}.px,.px img{image-rendering:pixelated}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:400;line-height:1;text-wrap:balance}
+h2{font-size:clamp(38px,6.2vw,68px);color:var(--oro);text-shadow:0 4px 0 #0006}h3{font-size:clamp(30px,2.6vw,36px)}
+section{padding:clamp(56px,9vw,112px) 0;position:relative}.c{width:min(1160px,100% - 36px);margin-inline:auto}
+.t{max-width:min(100%,780px)}.t p{margin-top:16px}
+.btn{font:inherit;font-size:26px;line-height:1;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:12px 26px;border:0;color:#2a0d12;background:var(--oro);text-decoration:none;cursor:pointer;box-shadow:0 -4px 0 #ffe7a0 inset,0 6px 0 #a05a10,0 6px 0 4px #1b0d2e;clip-path:none;touch-action:manipulation}
+.btn:hover{background:#ffd36e}.btn:active{transform:translateY(4px);box-shadow:0 -4px 0 #ffe7a0 inset,0 2px 0 #a05a10}
+:focus-visible{outline:4px solid #fff;outline-offset:4px}
+.foc{height:14px;background:radial-gradient(circle at 12px 7px,#ffe7a0 3px,#b06a14 3.6px 4.6px,#0000 5px) 0 0/24px 14px repeat-x,#2a0d12}
+@keyframes flota{from{transform:translateY(-7px) rotate(var(--g,0deg))}to{transform:translateY(7px) rotate(calc(var(--g,0deg) + 2deg))}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:#1b0d2eee;border-bottom:4px solid var(--oro)}
+.top .c{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.top a.m{display:flex;align-items:center;gap:10px;font-size:28px;color:var(--crema);text-decoration:none}.top .m img{width:36px}
+.top .btn{min-height:44px;font-size:22px;padding:8px 18px;box-shadow:0 -3px 0 #ffe7a0 inset,0 4px 0 #a05a10}
+.hero{padding:0;min-height:min(860px,calc(100svh - 68px));display:flex;overflow:hidden;background:#24120c}
+.hero .f{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#1b0d2ee0,#1b0d2e80 38%,#0000 62%,#0000 88%,#1b0d2e)}
+.hero .c{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:clamp(26px,5vh,56px)}
+.hero h1{font-size:clamp(50px,9.6vw,112px);text-shadow:0 5px 0 #7e1636,0 10px 0 #0007}
+.hero p{max-width:680px;margin-top:12px;font-size:clamp(22px,2.4vw,30px);text-shadow:0 2px 0 #000a}
+.hero .btn{margin-top:22px;font-size:clamp(27px,3.4vw,36px);min-height:68px;padding:14px 34px}
+.hero small{font-size:clamp(19px,1.6vw,23px);margin-top:20px;text-shadow:0 2px 0 #000}
+.esc{position:relative;width:min(760px,100%);flex:1;min-height:270px;margin-top:10px}
+.esc .k{position:absolute;bottom:22px;left:50%;height:min(230px,74%);translate:-50% 0;animation:resp 3.2s ease-in-out infinite alternate;transform-origin:50% 100%}
+.esc .s{position:absolute;bottom:14px;left:50%;width:180px;height:22px;margin-left:-90px;background:#0008;border-radius:50%}
+@keyframes resp{to{transform:scale(1.015,.975)}}
+@media(max-width:600px){.esc .k{height:150px}.esc .s{width:120px;margin-left:-60px}.esc .q{width:92px}}
+.esc .q{position:absolute;width:clamp(76px,13vw,128px);animation:flota var(--d,4s) ease-in-out infinite alternate;filter:drop-shadow(0 10px 0 #0006)}
+</style>
+<header class="top"><div class="c"><a class="m px" href="#guarida"><img src="img/ficha.png" alt="">Kleptomancia</a><a class="btn" data-apk href="https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.79/KSINO.apk">Descargar</a></div></header>
+<main>
+<section class="hero" id="guarida"><img class="f px" src="img/lgk.webp" alt=""><div class="c">
+<h1>La guarida de Klepto</h1><p>Abre paquetes, junta cartas raras y presume lo que te tocó. Un juego de colección en pixel art para Android.</p>
+<a class="btn" data-apk href="https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.79/KSINO.apk">Descargar Kleptomancia</a>
+<small>Gratis y sin crear cuenta. <span id="ver">Versión 2.79, 32 MB</span>, para Android 7 o más nuevo.</small>
+<div class="esc px" aria-hidden="true"><i class="s"></i>
+<img class="q" src="img/k_gema.webp" alt="" style="left:3%;top:18%;--g:-12deg;--d:4.4s"><img class="q" src="img/k_girasoles.webp" alt="" style="left:21%;top:44%;--g:-5deg;--d:3.7s"><img class="q" src="img/k_zafiro.webp" alt="" style="right:21%;top:42%;--g:5deg;--d:4.1s"><img class="q" src="img/k_klepto.webp" alt="" style="right:3%;top:16%;--g:12deg;--d:4.8s">
+<img class="k" src="img/f_klepto.png" alt=""></div></div></section>
+<div class="foc"></div>
+
+<style>
+.tea{background:#7a1226;overflow:hidden;text-align:center;padding-bottom:clamp(64px,9vw,120px)}
+.tea>.f{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 78%}
+.tea::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(#2a0512e6,#2a051299 34%,#2a051233 70%)}
+.tea .c{position:relative;z-index:2}.tea .t{margin-inline:auto}
+#mesa{height:clamp(330px,46vw,440px);position:relative;margin-top:24px;perspective:1100px}
+#paq{position:absolute;left:50%;top:50%;width:clamp(170px,22vw,226px);translate:-50% -50%;border:0;padding:0;background:none;cursor:pointer;animation:flota 3.6s ease-in-out infinite alternate;filter:drop-shadow(0 16px 0 #0007)}
+#paq.va{animation:abre .62s cubic-bezier(.5,0,.8,.4) forwards}
+@keyframes abre{0%{transform:none}18%{transform:rotate(-6deg)}36%{transform:rotate(6deg)}54%{transform:rotate(-5deg) scale(1.05)}72%{transform:scale(1.1,.94);opacity:1}100%{transform:scale(1.3,.2);opacity:0}}
+.sal{position:absolute;left:50%;top:50%;width:var(--w);margin:calc(var(--w)*-.7) 0 0 calc(var(--w)*-.5);transform:translate(0,60px) scale(.3);opacity:0;transition:transform .75s cubic-bezier(.2,.9,.25,1.12),opacity .3s;filter:drop-shadow(0 8px 0 #0006)}
+.sal.ya{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:1}.sal:hover{z-index:9}
+#dijo{min-height:56px;font-size:24px}
+</style>
+<section class="tea" id="paquete"><img class="f px" src="img/teatro.png" alt="" loading="lazy"><div class="c"><div class="t"><h2>Abre uno, la casa invita</h2><p>Tócalo. En el juego también puedes rasgarlo, cortarlo, agitarlo o apretarlo hasta que reviente.</p></div>
+<div id="mesa"><button id="paq" class="px" aria-label="Abrir el paquete de muestra"><img src="img/p_com.webp" alt=""></button></div>
+<p id="dijo" role="status"></p><button class="btn" id="otro" hidden>Abrir otro</button></div></section>
+<div class="foc"></div>
+
+<style>
+.col{background:var(--vino) repeating-linear-gradient(45deg,#ffffff08 0 14px,#0000 14px 28px)}
+.edi{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x proximity;padding:44px max(18px,calc(50vw - 580px)) 30px;scrollbar-color:var(--oro) #0004}
+.edi figure{margin:0;flex:0 0 clamp(150px,17vw,190px);scroll-snap-align:center;text-align:center}.edi img{width:100%;transition:transform .25s;filter:drop-shadow(0 10px 0 #0005)}
+.edi figure:nth-child(odd) img{animation:flota 4.2s ease-in-out infinite alternate}.edi figure:nth-child(even) img{animation:flota 3.6s ease-in-out infinite alternate-reverse}
+.edi figcaption{margin-top:20px;font-size:24px}
+.pqs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,5vw,72px);align-items:center;margin-top:clamp(28px,5vw,64px)}
+.pqs .fila{display:flex;justify-content:center}.pqs .fila img{width:26%;margin-inline:-3%;animation:flota 4s ease-in-out infinite alternate;filter:drop-shadow(0 10px 0 #0006)}
+@media(max-width:760px){.pqs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="col" id="coleccion"><div class="c t" style="max-width:none"><h2>Más de 250 cartas y doce acabados</h2><p class="t">Cada carta puede salir en doce ediciones. Aquí están todas; al mover el teléfono, brillan.</p></div>
+<div class="edi px" id="edi" tabindex="0" aria-label="Las doce ediciones"></div>
+<div class="c pqs"><div><h3>Llegan solos, dos veces al día</h3><div class="t"><p>A las 10 de la mañana y a las 5 de la tarde te esperan paquetes nuevos de comodines, tarot, planetas, espectrales o baraja.</p><p>Fíjate bien al abrirlos. Hay cartas falsas con otra escondida debajo, paquetes que no son lo que dicen y alguna carta maldita que no se deja vender.</p></div></div>
+<div class="fila px"><img src="img/p_tar.webp" alt="Paquete de tarot" style="--g:-9deg"><img src="img/p_pla.webp" alt="Paquete de planetas" style="--g:-3deg;animation-duration:3.4s"><img src="img/p_esp.webp" alt="Paquete de espectrales" style="--g:4deg;animation-duration:4.5s"><img src="img/p_bar.webp" alt="Paquete de baraja" style="--g:9deg;animation-duration:3.8s"></div></div></section>
+
+<style>
+.mes{background:var(--fieltro) radial-gradient(circle at 50% 30%,#1d7a5c,#0000 68%);border-block:12px solid var(--mad);box-shadow:0 0 0 4px var(--oro) inset}
+.jue{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:44px}
+.jue .mano{display:flex;justify-content:center;height:170px;margin-bottom:16px}.jue .mano img{width:104px;height:max-content;margin-inline:-20px;transform:translateY(var(--y,0)) rotate(var(--g));filter:drop-shadow(0 6px 0 #0004)}
+.leg{display:flex;justify-content:center;align-items:flex-end;gap:clamp(6px,3vw,38px);margin-top:56px}.leg figure{margin:0;text-align:center;flex:0 1 128px}.leg img{height:clamp(86px,15vw,150px);width:100%;object-fit:contain;object-position:50% 100%}.leg figcaption{margin-top:8px}
+@media(max-width:760px){.jue{grid-template-columns:minmax(0,1fr);gap:36px}.jue>div{text-align:center}.leg{flex-wrap:wrap;gap:20px}.leg figure{flex:0 0 92px}}
+</style>
+<section class="mes" id="lamesa"><div class="c"><div class="t"><h2>Siéntate a la mesa</h2><p>Juega contra la casa, contra un amigo a distancia o por Bluetooth con quien tengas enfrente. Cada semana hay un torneo distinto.</p></div>
+<div class="jue px"><div><div class="mano"><img src="img/b45.webp" alt="" style="--g:-9deg"><img src="img/b2.webp" alt="" style="--g:7deg"></div><h3>Blackjack</h3><p>Llega a 21 sin pasarte. Con fichas, con cartas o por puro orgullo.</p></div>
+<div><div class="mano"><img src="img/b28.webp" alt="" style="--g:-12deg;--y:8px"><img src="img/b29.webp" alt="" style="--g:0deg"><img src="img/b30.webp" alt="" style="--g:12deg;--y:8px"></div><h3>Mejor mano</h3><p>Póker sin rodeos: arma la mejor jugada y destápala.</p></div>
+<div><div class="mano"><img src="img/dorso.webp" alt="" style="--g:-10deg;--y:6px"><img src="img/b33.webp" alt="" style="--g:-3deg"><img src="img/dorso.webp" alt="" style="--g:5deg"><img src="img/b45.webp" alt="" style="--g:13deg;--y:8px"></div><h3>Bala rápida</h3><p>Cuatro cartas y tres segundos para ver la mano. Si dudas, ya perdiste.</p></div></div>
+<div class="leg px" id="leg"></div><p style="text-align:center;margin-top:18px">Los cinco legendarios juegan contigo, y cada uno tiene su maña.</p></div></section>
+
+<style>
+.vis{background:#120820}.vis .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:40px}
+.vis article{text-align:center;padding:26px 18px 30px;background:radial-gradient(circle at 50% 34%,var(--l),#0000 62%)}.vis article img{height:190px;margin:0 auto 18px;animation:resp 3s ease-in-out infinite alternate;transform-origin:50% 100%}
+.vis article p{margin-top:8px}@media(max-width:760px){.vis .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="vis" id="visitas"><div class="c"><h2>No eres el único que anda por aquí</h2><div class="g px">
+<article style="--l:#8a2436"><img src="img/f_filo.png" alt=""><h3>Filo</h3><p>Pone su puesto algunas noches, entre las 7:30 y las 9. Te pide una carta y te ofrece un cofre cerrado.</p></article>
+<article style="--l:#5a3a9a"><img src="img/f_ojo.png" alt=""><h3>Tercer ojo</h3><p>Se aparece sin avisar y adivina lo que trae tu próximo paquete.</p></article>
+<article style="--l:#a0601a"><img src="img/f_maestro.png" alt=""><h3>Maestro de ceremonias</h3><p>Llega cuando no hay fiesta, con tres cartas y las manos muy rápidas. No le quites la vista.</p></article></div></div></section>
+
+<style>
+.soc{background:#6a3a24 radial-gradient(#0002 1.5px,#0000 2px) 0 0/9px 9px;overflow:hidden}.soc .c{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(30px,6vw,80px);align-items:center}
+.tel{display:flex;justify-content:center;height:clamp(420px,52vw,590px);position:relative}.tel img{position:absolute;height:100%;width:auto;max-width:none;border:8px solid #1b0d2e;box-shadow:0 0 0 4px var(--oro),0 18px 0 4px #0005}
+.tel img:nth-child(1){transform:translateX(-34%) rotate(-5deg) scale(.86)}.tel img:nth-child(2){transform:translateX(24%) rotate(3deg)}
+.soc dl{margin:22px 0 0}.soc dt{font-size:28px;color:var(--oro);margin-top:18px}.soc dd{margin:2px 0 0}
+@media(max-width:800px){.soc .c{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="soc" id="presume"><div class="c"><div><h2>Lo bueno se presume</h2><dl><dt>Vitrina</dt><dd>Pon tus nueve favoritas en un estante de madera, con la radio encendida.</dd><dt>Subasta</dt><dd>Una carta nueva cada hora, para todos los jugadores. Se la lleva quien ofrezca más.</dd><dt>Muro</dt><dd>Publica la carta que te salió o ponla en venta.</dd><dt>Amigos</dt><dd>Intercambia cartas y manda regalos envueltos. Sin chat y sin que nadie sepa si estás conectado.</dd></dl></div>
+<div class="tel px"><img src="img/s_album.webp" alt="Pantalla de la colección" loading="lazy"><img src="img/s_vitrina.webp" alt="Pantalla de la vitrina con ocho cartas" loading="lazy"></div></div></section>
+
+<style>
+.per{background:#2a1450;overflow:hidden}.ban{display:flex;gap:22px;width:max-content;margin-top:26px;animation:pasa 70s linear infinite}.ban.b{animation-direction:reverse}.ban:hover{animation-play-state:paused}@keyframes pasa{to{transform:translateX(calc(-50% - 11px))}}
+.ban figure{margin:0;width:clamp(290px,34vw,430px);position:relative;border:4px solid var(--oro)}.ban figure>img{width:100%;aspect-ratio:400/171}
+.ban .v{position:absolute;left:0;right:0;bottom:0;height:74%;display:flex;align-items:flex-end;justify-content:center}.ban .v img{height:100%;filter:drop-shadow(0 0 1px #000)}
+.tit{display:flex;flex-wrap:wrap;gap:14px 20px;margin-top:40px;justify-content:center}.tit img{height:46px;width:auto}
+@media(prefers-reduced-motion:reduce){.per{overflow-x:auto}}
+</style>
+<section class="per" id="perfil"><div class="c t" style="max-width:none"><h2>Hazte de un nombre</h2><p class="t">38 banners animados, 81 títulos y 250 logros con premio. Algunos no se consiguen en una semana. Ni en un mes.</p></div>
+<div class="ban px" id="ban"></div><div class="c tit px" id="tit"></div></section>
+
+<style>
+.tem{background:#0d2340}.pue{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2.4vw,28px);margin-top:40px}
+.pue div{aspect-ratio:3/4.4;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:14px 6px;text-align:center;border:8px solid #54301e;border-bottom-width:14px;background:var(--p);position:relative;font-size:clamp(20px,2.1vw,27px);line-height:1.08}
+.pue div::before{content:"";position:absolute;inset:0 0 0 0;background:linear-gradient(90deg,#0004 0 6px,#0000 6px calc(50% - 2px),#0005 calc(50% - 2px) calc(50% + 2px),#0000 calc(50% + 2px))}
+.pue div::after{content:"";position:absolute;left:50%;top:28%;width:26px;height:44px;margin-left:-13px;background:radial-gradient(circle at 50% 11px,#000 9px,#0000 9.6px),linear-gradient(#000,#000) 50% 100%/12px 28px no-repeat;opacity:.75}
+.pue .ab{background:radial-gradient(circle at 50% 42%,#fff3c0,#ffc64a 30%,#b4502a 78%)}.pue .ab::before,.pue .ab::after{display:none}.pue .ab img{position:absolute;top:18%;height:46%;animation:resp 3s ease-in-out infinite alternate}
+.pue b,.pue span{position:relative;font-weight:400;text-shadow:0 2px 0 #0007;text-wrap:balance}.pue .ab b{text-shadow:none}.pue .ab b{color:#3a1010}
+@media(max-width:620px){.pue{grid-template-columns:repeat(2,minmax(0,1fr))}.pue div{aspect-ratio:3/3.4}}
+</style>
+<section class="tem" id="temporadas"><div class="c"><div class="t"><h2>Hay puertas que solo abren en su fecha</h2><p>El juego sabe qué día es. Cuando llega la temporada, cambia por dentro. De las que siguen cerradas solo te dejamos una pista.</p></div>
+<div class="pue px"><div class="ab" id="nav" style="--p:#7a2030"><img src="img/f_klepto.png" alt=""><b>Navidad</b><b>Hasta el 6 de enero</b></div><div style="--p:#7a3a5a"><span>Cuando el frío se va, algo florece</span></div><div style="--p:#1c6478"><span>Cuando el sol pega fuerte, mira hacia el agua</span></div><div style="--p:#8a4418"><span>Cuando huele a flores y cera, alguien regresa</span></div></div></div></section>
+
+<style>
+.ins{background:var(--vino)}.ins .c{display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:clamp(30px,6vw,84px);align-items:center}
+.ins video{width:100%;aspect-ratio:9/16;background:#000;border:8px solid #1b0d2e;box-shadow:0 0 0 4px var(--oro)}
+.ins ol{margin:26px 0 30px;padding:0;list-style:none;counter-reset:p}.ins li{counter-increment:p;display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 14px;margin-top:20px}.ins li::before{content:counter(p);grid-row:span 2;width:52px;height:52px;display:grid;place-items:center;font-size:34px;line-height:1;color:#2a0d12;background:var(--oro);box-shadow:0 -4px 0 #ffe7a0 inset,0 5px 0 #a05a10}
+.ins li b{font-weight:400;font-size:clamp(27px,2.4vw,33px);color:var(--oro)}
+@media(max-width:760px){.ins .c{grid-template-columns:minmax(0,1fr)}.ins video{max-width:300px;margin-inline:auto;display:block;order:2}}
+footer{padding:36px 0 44px;background:#120820;font-size:20px;text-align:center}footer p{margin:6px auto 0;max-width:760px}
+</style>
+<div class="foc"></div>
+<section class="ins" id="instalar"><div class="c"><video controls playsinline preload="none" poster="img/trailer.jpg" src="trailer.mp4"></video><div><h2>Llévatelo</h2>
+<ol><li><b>Descarga el archivo</b><span>Ábrelo desde tu teléfono Android. No está en Play Store: baja directo de aquí.</span></li><li><b>Dale permiso a tu navegador</b><span>Android te va a preguntar si confías en esta fuente. Acéptalo solo para tu navegador; después puedes quitarle el permiso.</span></li><li><b>Instala y abre tu primer paquete</b><span>Las siguientes versiones te avisan dentro del juego y se instalan encima, sin perder tus cartas.</span></li></ol>
+<a class="btn" data-apk href="https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.79/KSINO.apk">Descargar Kleptomancia</a></div></div></section>
+</main>
+<footer><div class="c"><p>Kleptomancia es un proyecto de fans, gratis, sin publicidad y sin compras. En español e inglés.</p><p>Banners animados aportados por cozyvale.</p></div></footer>
+
+<script>{
+const $=i=>document.getElementById(i),R=matchMedia('(prefers-reduced-motion:reduce)').matches,az=n=>Math.random()*n|0;
+const ED=[['conde','Laminada','Conde'],['orbita','Holográfica','Órbita'],['reloj','Negativa','Reloj de arena'],['avaro','Dorada','Avaro'],['gema','Cristal','Gema tallada'],['girasoles','Glitch','Girasoles'],['barba','Galaxia','Barbarroja'],['cenizo','Viva','Cenizo'],['zafiro','Policromática','Zafiro'],['pierrot','Infinito','Pierrot'],['klepto','Gominola','Klepto'],['escarlata','Lienzo','Escarlata']];
+$('edi').innerHTML=ED.map(([f,e,n])=>`<figure><img src="img/k_${f}.webp" alt="${n}, edición ${e.toLowerCase()}" loading="lazy"><figcaption>${e}</figcaption></figure>`).join('');
+$('leg').innerHTML=[['x_chicot','Escarlata'],['brindis','Barbarroja'],['llanto','Pierrot'],['duda','Cenizo'],['x_triboulet','Zafiro']].map(([f,n])=>`<figure><img src="img/a_${f}.webp" alt="" loading="lazy"><figcaption>${n}</figcaption></figure>`).join('');
+const B=[['cometa','ojo'],['sakura','gato'],['castillo','conde'],['neon','filo'],['volcan','barba'],['aurora','klepto'],['grimorio','maestro'],['viaducto','zafiro'],['concierto','melena'],['forja','cenizo']],h=B.map(([b,f])=>`<figure><img src="img/b_${b}.webp" alt="" loading="lazy"><div class="v"><img src="img/f_${f}.png" alt="" loading="lazy"></div></figure>`).join('');$('ban').innerHTML=h+h;
+$('tit').innerHTML=[['granklepto','El Gran Klepto'],['leyenda',''],['caos',''],['tiempo',''],['obra',''],['inalc',''],['destino','']].map(([k,n])=>`<img src="img/t_${k}.webp" alt="${n}" loading="lazy">`).join('');
+/* el paquete de muestra: tres comunes y al final algo mejor */
+const CO=[['gato','Gato blanco'],['filo','Filo'],['ojo','Tercer ojo'],['maestro','Maestro de ceremonias']],RA=[...ED,['melena','Galaxia','Melena salvaje'],['dado','Laminada','Dado verde']],P=['com','tar','pla','esp','bar'];
+const nuevo=()=>{$('mesa').querySelectorAll('.sal').forEach(e=>e.remove());const p=$('paq');p.classList.remove('va');p.hidden=false;$('otro').hidden=true;$('dijo').textContent=''};
+$('paq').onclick=()=>{const p=$('paq');if(p.classList.contains('va'))return;p.classList.add('va');const L=[...CO].sort(()=>Math.random()-.5).slice(0,3),r=[...RA].sort(()=>Math.random()-.5).slice(0,2),T=[...L.map(x=>[x[0],x[1]]),...r.map(x=>[x[0],`${x[2]}, ${x[1].toLowerCase()}`])],m=$('mesa'),an=m.clientWidth,w=Math.min(158,an/3.5),pa=Math.min(w*1.12,(an-w)/4.1);
+ for(const[f]of T)new Image().src=`img/k_${f}.webp`;setTimeout(()=>{p.hidden=true;T.forEach(([f,n],i)=>{const e=new Image();e.src=`img/k_${f}.webp`;e.alt=n;e.className='sal';const u=i-2;e.style.cssText=`--w:${w}px;--x:${u*pa}px;--y:${u*u*9-10}px;--r:${u*5}deg;transition-delay:${i*110}ms`;m.append(e);e.offsetWidth;e.classList.add('ya')});setTimeout(()=>{$('dijo').textContent=`Te salió ${T[4][1]}. Aquí se queda; en el juego ya sería tuya.`;$('otro').hidden=false},R?0:1150)},R?0:600)};
+$('otro').onclick=()=>{nuevo();$('paq').focus({preventScroll:true})};
+/* la puerta de Navidad se cierra sola cuando termina */
+{const d=new Date(),m=d.getMonth(),q=d.getDate();if(!(m===11&&q>=16||m===0&&q<=6)){$('nav').className='';$('nav').innerHTML='<span>Cuando se acaba el año, alguien trae regalos</span>'}}
+/* siempre la versión más nueva; si no hay respuesta, queda la que ya trae el botón */
+fetch('https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/version.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{const a=j.apps['com.ksino.juego'];if(!/^https:\/\/raw\.githubusercontent\.com\/GonzaloJK-18\/KSINO\//.test(a.url))return;document.querySelectorAll('[data-apk]').forEach(e=>e.href=a.url);$('ver').textContent=`Versión ${j.version}, ${Math.round(a.bytes/1e6)} MB`}).catch(()=>{});
+}</script></body></html>
