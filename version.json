@@ -1,21 +1,21 @@
 {
- "codigo": 78,
- "version": "2.73",
+ "codigo": 79,
+ "version": "2.74",
  "notas": [
-  "El botón de atrás del teléfono ahora te regresa a la página de donde vienes y ya no cierra la app",
-  "Fondo de Navidad nuevo: un tejido que se mueve suave",
-  "Mejoras en la subasta, el podio, la tarjeta de lealtad, la Tienda y la composta"
+  "En el muro de la comunidad, las cartas presumidas y en venta ahora flotan",
+  "El botón de atrás del teléfono te regresa a la página de donde vienes y ya no cierra la app",
+  "Fondo de Navidad nuevo: un tejido que se mueve suave"
  ],
  "notasEn": [
-  "Your phone's back button now takes you to the page you came from and no longer closes the app",
-  "New Christmas background: a knit pattern that moves smoothly",
-  "Improvements to the auction, podium, loyalty card, Shop and compost"
+  "On the community wall, cards on display and for sale now float",
+  "Your phone's back button takes you to the page you came from and no longer closes the app",
+  "New Christmas background: a knit pattern that moves smoothly"
  ],
  "apps": {
   "com.ksino.juego": {
-   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.73/KSINO.apk",
+   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.74/KSINO.apk",
    "bytes": 30286736,
-   "sha256": "adeaaf3db16bd885c776d2209a9a6b4e564a979a8da41c8c016ff1d49c9636fb"
+   "sha256": "52b60807bfed6193a673d9841b36fd93d8783c7b1ac71ae837e1cd1943b4ec23"
   }
  }
 }
