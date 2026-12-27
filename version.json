@@ -1,25 +1,21 @@
 {
- "codigo": 74,
- "version": "2.69",
+ "codigo": 75,
+ "version": "2.70",
  "notas": [
-  "KSINO ahora se llama Kleptomancia: nombre nuevo, icono nuevo y el mismo juego. Tu colección sigue intacta",
-  "Todas las cartas y paquetes tienen arte y nombres nuevos",
-  "Social: tus amigos y el muro de la comunidad, para presumir, vender y reaccionar",
-  "La Tienda es más amplia y los emotes se mueven",
-  "Jotas, reinas y reyes nuevos en la baraja"
+  "Las cartas espectrales estrenan nombre y letrero. Tus copias siguen siendo las mismas",
+  "¿Vienes de KSINO? Ahora se llama Kleptomancia: nombre, icono y arte nuevos, con tu colección intacta",
+  "Social: tus amigos y el muro de la comunidad, para presumir, vender y reaccionar"
  ],
  "notasEn": [
-  "KSINO is now called Kleptomancia: new name, new icon, same game. Your collection is untouched",
-  "Every card and pack has new art and new names",
-  "Social: your friends and the community wall, to show off, sell and react",
-  "A roomier Shop, and emotes that move",
-  "New jacks, queens and kings in the deck"
+  "Spectral cards get new names and nameplates. Your copies are still the same",
+  "Coming from KSINO? It is now Kleptomancia: new name, icon and art, with your collection untouched",
+  "Social: your friends and the community wall, to show off, sell and react"
  ],
  "apps": {
   "com.ksino.juego": {
-   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.69/KSINO.apk",
-   "bytes": 30167952,
-   "sha256": "bf283606e1003c86918b92f69925fe6b5e6f92034791cb2a935e63a5f3d64927"
+   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.70/KSINO.apk",
+   "bytes": 30282640,
+   "sha256": "4b0f3eb3dd5c4c67cc955544843c59da7f8ff59d7d6167c945fdb8a9b627cc0f"
   }
  }
 }
