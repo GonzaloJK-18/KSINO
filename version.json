@@ -1,23 +1,21 @@
 {
- "codigo": 77,
- "version": "2.72",
+ "codigo": 78,
+ "version": "2.73",
  "notas": [
+  "El botón de atrás del teléfono ahora te regresa a la página de donde vienes y ya no cierra la app",
   "Fondo de Navidad nuevo: un tejido que se mueve suave",
-  "La subasta, el podio, la tarjeta de lealtad y los estantes de la Tienda quedaron más limpios y mejor dibujados",
-  "La composta ya se ve completa y los rivales de la mesa tienen su nombre en inglés",
-  "Dos notas al abrir: una sobre el uso de IA y un agradecimiento a LocalThunk. Se pasan con un toque"
+  "Mejoras en la subasta, el podio, la tarjeta de lealtad, la Tienda y la composta"
  ],
  "notasEn": [
+  "Your phone's back button now takes you to the page you came from and no longer closes the app",
   "New Christmas background: a knit pattern that moves smoothly",
-  "The auction, podium, loyalty card and Shop shelves are cleaner and better drawn",
-  "Compost now fills the screen, and table rivals have their English names",
-  "Two notes on launch: one about the use of AI and a thank-you to LocalThunk. Tap to skip"
+  "Improvements to the auction, podium, loyalty card, Shop and compost"
  ],
  "apps": {
   "com.ksino.juego": {
-   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.72/KSINO.apk",
+   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.73/KSINO.apk",
    "bytes": 30286736,
-   "sha256": "134047333ed09ddb34dda5cdbab7ac153d1aecb9e19f7ec1ac30d4848a612cdc"
+   "sha256": "adeaaf3db16bd885c776d2209a9a6b4e564a979a8da41c8c016ff1d49c9636fb"
   }
  }
 }
