@@ -1,33 +1,19 @@
 {
- "codigo": 83,
- "version": "2.78",
+ "codigo": 84,
+ "version": "2.79",
  "notas": [
-  "Tu perfil tiene tres pestañas: Perfil, Personalizar y Logros",
-  "38 banners animados aportados por cozyvale y 81 títulos, muchos con sus ideas",
-  "250 logros con premio: cartas, paquetes, banners, títulos y fichas",
-  "Bala rápida, un juego nuevo en La mesa: tres segundos para ver la mano",
-  "Un torneo por semana: Blackjack, Mejor mano y Bala rápida, por turnos",
-  "El Maestro de ceremonias llega cuando acabe la Navidad",
-  "Corregido: las cartas malditas ya se pueden liberar",
-  "Corregido: la vista grande de las cartas ya no pierde su efecto",
-  "La mesa va más ligera y los paquetes suenan un poco más"
+  "Corregido: los rituales ya cuentan cuando abres todos los paquetes juntos",
+  "Las lecturas del tarot también pueden salir al abrir todos juntos"
  ],
  "notasEn": [
-  "Your profile has three tabs: Profile, Customize and Achievements",
-  "38 animated banners contributed by cozyvale and 81 titles, many from the same mind",
-  "250 achievements with rewards: cards, packs, banners, titles and chips",
-  "Quick Shot, a new game at the Table: three seconds to spot the hand",
-  "One tournament a week: Blackjack, Best Hand and Quick Shot take turns",
-  "The Master of Ceremonies arrives when Christmas ends",
-  "Fixed: cursed cards can be freed again",
-  "Fixed: the large card view no longer loses its effect",
-  "The Table runs lighter and packs sound a bit louder"
+  "Fixed: rituals now count when you open all packs at once",
+  "Tarot readings can also appear when opening all packs at once"
  ],
  "apps": {
   "com.ksino.juego": {
-   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.78/KSINO.apk",
-   "bytes": 31924219,
-   "sha256": "a14624ee4549dfcb0fe844027e8ba50fad28e060b8cd87be5653d779a6053598"
+   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.79/KSINO.apk",
+   "bytes": 31936507,
+   "sha256": "4e98fbf72c74b88d0682a25c39701751141c6b994d796e1d8e3da8ab4aee468c"
   }
  }
 }
