@@ -1,21 +1,23 @@
 {
- "codigo": 79,
- "version": "2.74",
+ "codigo": 80,
+ "version": "2.75",
  "notas": [
-  "En el muro de la comunidad, las cartas presumidas y en venta ahora flotan",
-  "El botón de atrás del teléfono te regresa a la página de donde vienes y ya no cierra la app",
-  "Fondo de Navidad nuevo: un tejido que se mueve suave"
+  "Paquetes de plástico: textura y brillo nuevos, vista 3D con volumen y sonidos más reales. Agítalos y oye las cartas",
+  "Tres planetas cambian de nombre: Vesta, Orcus y Faetón. Tus copias siguen siendo las mismas",
+  "Algunas cartas ahora son escasas y las ediciones salen un poco menos: completar la colección será más largo",
+  "La tarjeta de lealtad ahora flota en la Tienda"
  ],
  "notasEn": [
-  "On the community wall, cards on display and for sale now float",
-  "Your phone's back button takes you to the page you came from and no longer closes the app",
-  "New Christmas background: a knit pattern that moves smoothly"
+  "Plastic packs: new texture and shine, a 3D view with real volume and more realistic sounds. Shake them to hear the cards",
+  "Three planets get new names: Vesta, Orcus and Phaeton. Your copies are still the same",
+  "Some cards are now scarce and editions show up a little less: completing the collection will take longer",
+  "The loyalty card now floats in the Shop"
  ],
  "apps": {
   "com.ksino.juego": {
-   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.74/KSINO.apk",
-   "bytes": 30286736,
-   "sha256": "52b60807bfed6193a673d9841b36fd93d8783c7b1ac71ae837e1cd1943b4ec23"
+   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.75/KSINO.apk",
+   "bytes": 30315408,
+   "sha256": "2bf7a31fbb36065f099a06794aabe39cd16cb216653e4a81031a057729ea8b07"
   }
  }
 }
