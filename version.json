@@ -1,21 +1,33 @@
 {
- "codigo": 82,
- "version": "2.77",
+ "codigo": 83,
+ "version": "2.78",
  "notas": [
-  "Al quedarte sin paquetes ya no se queda uno flotando",
-  "Los avisos del inicio pasan sin parpadeos",
-  "Con wifi, al entrar sale un minitráiler de todo lo que puedes hacer con tus paquetes"
+  "Tu perfil tiene tres pestañas: Perfil, Personalizar y Logros",
+  "38 banners animados aportados por cozyvale y 81 títulos, muchos con sus ideas",
+  "250 logros con premio: cartas, paquetes, banners, títulos y fichas",
+  "Bala rápida, un juego nuevo en La mesa: tres segundos para ver la mano",
+  "Un torneo por semana: Blackjack, Mejor mano y Bala rápida, por turnos",
+  "El Maestro de ceremonias llega cuando acabe la Navidad",
+  "Corregido: las cartas malditas ya se pueden liberar",
+  "Corregido: la vista grande de las cartas ya no pierde su efecto",
+  "La mesa va más ligera y los paquetes suenan un poco más"
  ],
  "notasEn": [
-  "When you run out of packs, none is left floating",
-  "The opening notices change without flicker",
-  "On Wi-Fi, a mini-trailer shows everything you can do with your packs"
+  "Your profile has three tabs: Profile, Customize and Achievements",
+  "38 animated banners contributed by cozyvale and 81 titles, many from the same mind",
+  "250 achievements with rewards: cards, packs, banners, titles and chips",
+  "Quick Shot, a new game at the Table: three seconds to spot the hand",
+  "One tournament a week: Blackjack, Best Hand and Quick Shot take turns",
+  "The Master of Ceremonies arrives when Christmas ends",
+  "Fixed: cursed cards can be freed again",
+  "Fixed: the large card view no longer loses its effect",
+  "The Table runs lighter and packs sound a bit louder"
  ],
  "apps": {
   "com.ksino.juego": {
-   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.77/KSINO.apk",
-   "bytes": 30360464,
-   "sha256": "861f7376f758731e0881c4d1d3495c778640cc431a54451470d7327c5a857f43"
+   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.78/KSINO.apk",
+   "bytes": 31924219,
+   "sha256": "a14624ee4549dfcb0fe844027e8ba50fad28e060b8cd87be5653d779a6053598"
   }
  }
 }
