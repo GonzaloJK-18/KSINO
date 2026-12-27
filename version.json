@@ -1,23 +1,21 @@
 {
- "codigo": 80,
- "version": "2.75",
+ "codigo": 81,
+ "version": "2.76",
  "notas": [
-  "Paquetes de plástico: textura y brillo nuevos, vista 3D con volumen y sonidos más reales. Agítalos y oye las cartas",
-  "Tres planetas cambian de nombre: Vesta, Orcus y Faetón. Tus copias siguen siendo las mismas",
-  "Algunas cartas ahora son escasas y las ediciones salen un poco menos: completar la colección será más largo",
-  "La tarjeta de lealtad ahora flota en la Tienda"
+  "Los paquetes ahora son enormes y están en 3D: gíralos, agítalos, apriétalos, rásgalos o córtalos con el dedo",
+  "Cada tipo de paquete tiene su propio sonido, suave para no tapar la música",
+  "Las aperturas siguen con la misma luz y volumen del paquete"
  ],
  "notasEn": [
-  "Plastic packs: new texture and shine, a 3D view with real volume and more realistic sounds. Shake them to hear the cards",
-  "Three planets get new names: Vesta, Orcus and Phaeton. Your copies are still the same",
-  "Some cards are now scarce and editions show up a little less: completing the collection will take longer",
-  "The loyalty card now floats in the Shop"
+  "Packs are now huge and in 3D: spin, shake, squeeze, tear or slice them with your finger",
+  "Every type of pack has its own sound, soft enough not to cover the music",
+  "Openings keep the pack's own light and volume"
  ],
  "apps": {
   "com.ksino.juego": {
-   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.75/KSINO.apk",
-   "bytes": 30315408,
-   "sha256": "2bf7a31fbb36065f099a06794aabe39cd16cb216653e4a81031a057729ea8b07"
+   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.76/KSINO.apk",
+   "bytes": 30360464,
+   "sha256": "29905af2be90d00427061c7221223bee429f05c20d87ef198cb80a2bd6c7ff07"
   }
  }
 }
