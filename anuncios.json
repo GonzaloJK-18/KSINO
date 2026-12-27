@@ -1,8 +1,146 @@
 {
  "anuncios": [
   {
+   "id": "269-nombre",
+   "img": "kan1.webp",
+   "f": "#4a1230",
+   "y": 46,
+   "ve": "album",
+   "min": "2.69",
+   "hasta": "2027-03-15T06:00:00Z",
+   "es": {
+    "corto": "Ahora: Kleptomancia",
+    "tit": "KSINO ahora es Kleptomancia",
+    "txt": "Nombre nuevo, cara nueva y el mismo juego. Tu colección, tu dinero y tus amigos siguen aquí.",
+    "alt": "La cara de Klepto",
+    "boton": "Ver mi colección"
+   },
+   "en": {
+    "corto": "Now: Kleptomancia",
+    "tit": "KSINO is now Kleptomancia",
+    "txt": "New name, new face, same game. Your collection, your money and your friends are still here.",
+    "alt": "Klepto's face",
+    "boton": "See my collection"
+   }
+  },
+  {
+   "id": "269-arte",
+   "img": "kan2.webp",
+   "f": "#1c1048",
+   "y": 40,
+   "ve": "album",
+   "min": "2.69",
+   "hasta": "2027-03-15T06:00:00Z",
+   "es": {
+    "corto": "Todo con arte nuevo",
+    "tit": "Cada carta, dibujada otra vez",
+    "txt": "Comodines, tarot, planetas, espectrales, vales y paquetes. Son las mismas cartas que ya tenías, con otra ropa.",
+    "alt": "Cartas con el arte nuevo",
+    "boton": "Ver mi colección"
+   },
+   "en": {
+    "corto": "All-new art",
+    "tit": "Every card, drawn again",
+    "txt": "Jokers, tarot, planets, spectrals, vouchers and packs. The same cards you already had, dressed differently.",
+    "alt": "Cards with the new art",
+    "boton": "See my collection"
+   }
+  },
+  {
+   "id": "269-corte",
+   "img": "kan3.webp",
+   "f": "#4a1230",
+   "y": 30,
+   "ve": "junta",
+   "min": "2.69",
+   "hasta": "2027-03-15T06:00:00Z",
+   "es": {
+    "corto": "La corte de Klepto",
+    "tit": "La baraja tiene su propia corte",
+    "txt": "Jotas, reinas y reyes nuevos en los cuatro palos. Llévalos a La mesa.",
+    "alt": "Jotas y reinas de la baraja",
+    "boton": "Ir a La mesa"
+   },
+   "en": {
+    "corto": "Klepto's court",
+    "tit": "The deck has its own court",
+    "txt": "New jacks, queens and kings in all four suits. Take them to The table.",
+    "alt": "Jacks and queens from the deck",
+    "boton": "Go to The table"
+   }
+  },
+  {
+   "id": "269-muro",
+   "img": "kan4.webp",
+   "f": "#123c30",
+   "y": 20,
+   "ve": "amigos",
+   "min": "2.69",
+   "hasta": "2027-03-15T06:00:00Z",
+   "es": {
+    "corto": "El muro",
+    "tit": "Nuevo: el muro de la comunidad",
+    "txt": "En Social puedes presumir una carta al día y vender dos. Los demás reaccionan con sus emotes. Todo se quita a los dos días.",
+    "alt": "El muro de la comunidad",
+    "boton": "Ir a Social"
+   },
+   "en": {
+    "corto": "The wall",
+    "tit": "New: the community wall",
+    "txt": "In Social you can show off one card a day and sell two. Others react with their emotes. Everything comes down after two days.",
+    "alt": "The community wall",
+    "boton": "Go to Social"
+   }
+  },
+  {
+   "id": "269-tienda",
+   "img": "kan5.webp",
+   "f": "#3a1c12",
+   "y": 60,
+   "ve": "tienda",
+   "min": "2.69",
+   "hasta": "2027-03-15T06:00:00Z",
+   "es": {
+    "corto": "Tienda más amplia",
+    "tit": "La Tienda respira",
+    "txt": "Los paquetes se ven más grandes, con su precio a la vista. En Canjes está tu tarjeta de lealtad.",
+    "alt": "El puesto de la Tienda",
+    "boton": "Ir a la Tienda"
+   },
+   "en": {
+    "corto": "Roomier Shop",
+    "tit": "The Shop has room to breathe",
+    "txt": "Packs look bigger, with prices in plain sight. Trade-ins holds your loyalty card.",
+    "alt": "The Shop stall",
+    "boton": "Go to the Shop"
+   }
+  },
+  {
+   "id": "269-emotes",
+   "img": "kan6.webp",
+   "f": "#1c1048",
+   "y": 30,
+   "ve": "tienda",
+   "min": "2.69",
+   "hasta": "2027-03-15T06:00:00Z",
+   "es": {
+    "corto": "Emotes con vida",
+    "tit": "Tus emotes ya se mueven",
+    "txt": "Los 34 tienen su propia animación, en todas sus ediciones.",
+    "alt": "Emotes en movimiento",
+    "boton": "Ir a la Tienda"
+   },
+   "en": {
+    "corto": "Living emotes",
+    "tit": "Your emotes now move",
+    "txt": "All 34 have their own animation, in every edition.",
+    "alt": "Emotes in motion",
+    "boton": "Go to the Shop"
+   }
+  },
+  {
    "id": "250-navidad",
-   "img": "navidad-2.webp",
+   "img": "navidad-3.webp",
    "f": "#2a2a66",
    "y": 38,
    "ve": "jardin",
@@ -25,7 +163,7 @@
   },
   {
    "id": "250-regalo",
-   "img": "regalo-2.webp",
+   "img": "regalo-3.webp",
    "f": "#1d3a7a",
    "y": 44,
    "ve": "tienda",
@@ -44,178 +182,6 @@
     "txt": "It's waiting for you in the Shop. It's free, one per player, and its 3 cards come in a good edition. And stop by again at New Year's.",
     "alt": "Three Christmas gift packs",
     "boton": "Get my gift"
-   }
-  },
-  {
-   "id": "250-misterio",
-   "img": "misterio-2.webp",
-   "f": "#2a1050",
-   "y": 52,
-   "ve": "album",
-   "min": "2.50",
-   "es": {
-    "corto": "¿Qué esconde el «?»?",
-    "tit": "Algo más viene en camino",
-    "txt": "¿Viste cartas tapadas con un «?»? No es un error. Cada una espera su momento, y KSINO va a cambiar cuando llegue. ¿Cuándo? Eso no te lo vamos a decir.",
-    "alt": "Cartas tapadas con un signo de interrogación",
-    "boton": "Ver mi Colección"
-   },
-   "en": {
-    "corto": "What's behind the \"?\"",
-    "tit": "Something else is coming",
-    "txt": "Seen the cards covered with a \"?\"? It's not a bug. Each one is waiting for its moment, and KSINO will change when it comes. When? We're not telling.",
-    "alt": "Covered cards with a question mark",
-    "boton": "See my Collection"
-   }
-  },
-  {
-   "id": "244-amigos",
-   "img": "regalos-1.webp",
-   "f": "#4a1236",
-   "y": 62,
-   "ve": "amigos",
-   "min": "2.44",
-   "es": {
-    "corto": "Regala a tus amigos",
-    "tit": "Ya puedes tener amigos",
-    "txt": "Agrégalos con su ID, mira su vitrina e invítalos a tu mesa. Y una vez al mes, regálale a cada uno una carta de tu colección: tú eliges la envoltura, el acabado y el mensaje.",
-    "boton": "Ir a Amigos",
-    "alt": "Paquetes de regalo con moño y sello"
-   },
-   "en": {
-    "corto": "Gifts for your friends",
-    "tit": "Friends are here",
-    "txt": "Add them by ID, see their showcase and invite them to your table. And once a month, give each one a card from your collection: you pick the wrapping, the finish and the message.",
-    "boton": "Go to Friends",
-    "alt": "Gift packs with bows and seals"
-   }
-  },
-  {
-   "id": "244-legendarios",
-   "img": "legendarios-1.webp",
-   "f": "#0f4a38",
-   "y": 30,
-   "ve": "junta",
-   "min": "2.44",
-   "es": {
-    "corto": "Los legendarios te retan",
-    "tit": "Los legendarios te retan",
-    "txt": "En cada partida de torneo te toca uno al azar: Canio, Triboulet, Yorick, Chicot o Perkeo. Cada uno juega a su manera y tiene mucho que decir. En la práctica, tú eliges a quién retar.",
-    "boton": "Ir a La mesa",
-    "alt": "Los cinco comodines legendarios"
-   },
-   "en": {
-    "corto": "Legendary challengers",
-    "tit": "The legendaries challenge you",
-    "txt": "Every tournament game pits you against a random one: Canio, Triboulet, Yorick, Chicot or Perkeo. Each plays their own way and has plenty to say. In practice, you choose who to challenge.",
-    "boton": "Go to The table",
-    "alt": "The five legendary jokers"
-   }
-  },
-  {
-   "id": "244-doble",
-   "img": "doble-1.webp",
-   "f": "#5a1c14",
-   "y": 45,
-   "ve": "sobres",
-   "min": "2.44",
-   "es": {
-    "corto": "El doble de paquetes",
-    "tit": "El doble de paquetes",
-    "txt": "Ahora llegan 6 paquetes a las 10 AM y 6 a las 5 PM, y la Tienda ofrece otros 6 distintos. Las cartas raras salen menos por paquete, pero como abres el doble, las encuentras igual o antes. Y si tienes prisa: Abrirlos todos.",
-    "boton": "Ver mis paquetes",
-    "alt": "Paquetes en abanico"
-   },
-   "en": {
-    "corto": "Twice the packs",
-    "tit": "Twice the packs",
-    "txt": "6 packs now arrive at 10 AM and 6 more at 5 PM, and the Shop offers another 6 different ones. Rare cards show up less per pack, but since you open twice as many, you'll find them just as soon or sooner. In a hurry? Open them all.",
-    "boton": "See my packs",
-    "alt": "Packs in a fan"
-   }
-  },
-  {
-   "id": "240-mano",
-   "img": "anu6.webp",
-   "f": "#0f4a38",
-   "y": 46,
-   "ve": "junta",
-   "es": {
-    "corto": "Mejor mano",
-    "tit": "Nuevo juego: Mejor mano",
-    "txt": "Recibes 8 cartas de tu baraja, tienes 3 descartes y armas la mejor jugada de hasta 5. Gana quien se lleve 3 rondas. En La mesa hay una guía para aprender.",
-    "boton": "Ir a La mesa",
-    "alt": "Una escalera real en abanico"
-   },
-   "en": {
-    "corto": "Best hand",
-    "tit": "New game: Best hand",
-    "txt": "You get 8 cards from your deck and 3 discards to make the best hand of up to 5. First to win 3 rounds. There's a guide at The table to learn how.",
-    "boton": "Go to The table",
-    "alt": "A royal flush in a fan"
-   }
-  },
-  {
-   "id": "240-blackjack",
-   "img": "anu1.webp",
-   "f": "#5a1230",
-   "y": 20,
-   "ve": "junta",
-   "es": {
-    "corto": "¡Blackjack!",
-    "tit": "Blackjack contra tus amigos",
-    "txt": "Siéntate con alguien en La mesa, cerca o a distancia, y rétalo. Cada quien juega con su propia baraja. ¿Solo quieres pasar el rato? Elige amistosa.",
-    "boton": "Ir a La mesa",
-    "alt": "Dos comodines frente a frente en un duelo"
-   },
-   "en": {
-    "corto": "Blackjack!",
-    "tit": "Blackjack against your friends",
-    "txt": "Sit down with someone at The table, near or far, and challenge them. Everyone plays with their own deck. Just want to hang out? Choose friendly.",
-    "boton": "Go to The table",
-    "alt": "Two jokers facing off in a duel"
-   }
-  },
-  {
-   "id": "240-apuestas",
-   "img": "anu2.webp",
-   "f": "#4a0f24",
-   "y": 42,
-   "ve": "junta",
-   "es": {
-    "corto": "Apuesta tus cartas",
-    "tit": "Apuesta fichas o cartas",
-    "txt": "Pongan los dos la misma cantidad de fichas o una carta cada quien, y el ganador se lleva todo. Si se corta la conexión, cada quien recupera lo suyo.",
-    "boton": "Ir a La mesa",
-    "alt": "Dos cartas sobre una pila de fichas"
-   },
-   "en": {
-    "corto": "Bet your cards",
-    "tit": "Bet chips or cards",
-    "txt": "Both put in the same chips or one card each, and the winner takes all. If the connection drops, everyone gets theirs back.",
-    "boton": "Go to The table",
-    "alt": "Two cards on a stack of chips"
-   }
-  },
-  {
-   "id": "240-emotes",
-   "img": "anu5.webp",
-   "f": "#2a0f3a",
-   "y": 44,
-   "ve": "tienda",
-   "es": {
-    "corto": "Emotes",
-    "tit": "Búrlate con estilo",
-    "txt": "34 emotes para usar en tus partidas, algunos dorados, policromáticos, negativos o galaxia. Salen en la Tienda y en sus propios paquetes.",
-    "boton": "Ir a la Tienda",
-    "alt": "Emotes con distintos acabados"
-   },
-   "en": {
-    "corto": "Emotes",
-    "tit": "Tease with style",
-    "txt": "34 emotes to use in your games, some gold, polychrome, negative or galaxy. Found in the Shop and in their own packs.",
-    "boton": "Go to the Shop",
-    "alt": "Emotes with different finishes"
    }
   }
  ]

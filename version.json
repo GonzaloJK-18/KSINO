@@ -1,37 +1,25 @@
 {
- "codigo": 56,
- "version": "2.51",
+ "codigo": 74,
+ "version": "2.69",
  "notas": [
-  "El comerciante nocturno ahora se asoma en Paquetes para invitarte a su puesto. Tócalo y te lleva",
-  "Entrada nueva: Jimbo llega a saltos, y no viene solo",
-  "El comerciante nocturno estrena puesto, con su propia música. La noche del 25 viene con todos y se queda hasta la medianoche",
-  "El desafío del legendario: cada día uno distinto te espera en La mesa, con hasta $250 en premios y sin perder nada",
-  "Toca las cartas en la vitrina de tus amigos para verlas de cerca",
-  "Aviso de fotosensibilidad al abrir, y Sacar todas ahora reparte las cartas con calma, sin destellos",
-  "Navidad: una piñata al día y un regalo para cada jugador, hasta el 6 de enero",
-  "Una edición nueva, Escarcha, y otras tapadas con un signo de interrogación: cada una llegará en su momento",
-  "KSINO va a cambiar en ciertas fechas. ¿Cuáles? Ya lo verás",
-  "Jimbo te da un paseo por el juego la primera vez que entras",
-  "Tu perfil te ayuda a elegir un apodo para cuidar tu nombre real"
+  "KSINO ahora se llama Kleptomancia: nombre nuevo, icono nuevo y el mismo juego. Tu colección sigue intacta",
+  "Todas las cartas y paquetes tienen arte y nombres nuevos",
+  "Social: tus amigos y el muro de la comunidad, para presumir, vender y reaccionar",
+  "La Tienda es más amplia y los emotes se mueven",
+  "Jotas, reinas y reyes nuevos en la baraja"
  ],
  "notasEn": [
-  "The night merchant now peeks into Packs to invite you to his stall. Tap him and he'll take you there",
-  "New opening: Jimbo comes hopping in, and he's not alone",
-  "The night merchant has his own stall now, with his own music. On the night of the 25th he visits everyone and stays until midnight",
-  "The legendary challenge: a different one waits at The table every day, with up to $250 in prizes and nothing to lose",
-  "Tap the cards in your friends' showcases to see them up close",
-  "Photosensitivity warning on launch, and Reveal all now deals the cards calmly, with no flashing",
-  "Christmas: a piñata a day and a gift for every player, until January 6",
-  "A new edition, Frost, and others covered with a question mark: each will arrive in its own time",
-  "KSINO will change on certain dates. Which ones? You'll see",
-  "Jimbo gives you a tour of the game the first time you open it",
-  "Your profile helps you pick a nickname to keep your real name private"
+  "KSINO is now called Kleptomancia: new name, new icon, same game. Your collection is untouched",
+  "Every card and pack has new art and new names",
+  "Social: your friends and the community wall, to show off, sell and react",
+  "A roomier Shop, and emotes that move",
+  "New jacks, queens and kings in the deck"
  ],
  "apps": {
   "com.ksino.juego": {
-   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.51/KSINO.apk",
-   "bytes": 54190681,
-   "sha256": "ef01a9cd8d4de195c3588687e7dbcd29446e52a8867acd23e6e96238b3acc4b2"
+   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.69/KSINO.apk",
+   "bytes": 30167952,
+   "sha256": "bf283606e1003c86918b92f69925fe6b5e6f92034791cb2a935e63a5f3d64927"
   }
  }
 }
