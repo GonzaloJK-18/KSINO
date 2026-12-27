@@ -1,21 +1,23 @@
 {
- "codigo": 75,
- "version": "2.70",
+ "codigo": 77,
+ "version": "2.72",
  "notas": [
-  "Las cartas espectrales estrenan nombre y letrero. Tus copias siguen siendo las mismas",
-  "¿Vienes de KSINO? Ahora se llama Kleptomancia: nombre, icono y arte nuevos, con tu colección intacta",
-  "Social: tus amigos y el muro de la comunidad, para presumir, vender y reaccionar"
+  "Fondo de Navidad nuevo: un tejido que se mueve suave",
+  "La subasta, el podio, la tarjeta de lealtad y los estantes de la Tienda quedaron más limpios y mejor dibujados",
+  "La composta ya se ve completa y los rivales de la mesa tienen su nombre en inglés",
+  "Dos notas al abrir: una sobre el uso de IA y un agradecimiento a LocalThunk. Se pasan con un toque"
  ],
  "notasEn": [
-  "Spectral cards get new names and nameplates. Your copies are still the same",
-  "Coming from KSINO? It is now Kleptomancia: new name, icon and art, with your collection untouched",
-  "Social: your friends and the community wall, to show off, sell and react"
+  "New Christmas background: a knit pattern that moves smoothly",
+  "The auction, podium, loyalty card and Shop shelves are cleaner and better drawn",
+  "Compost now fills the screen, and table rivals have their English names",
+  "Two notes on launch: one about the use of AI and a thank-you to LocalThunk. Tap to skip"
  ],
  "apps": {
   "com.ksino.juego": {
-   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.70/KSINO.apk",
-   "bytes": 30282640,
-   "sha256": "4b0f3eb3dd5c4c67cc955544843c59da7f8ff59d7d6167c945fdb8a9b627cc0f"
+   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.72/KSINO.apk",
+   "bytes": 30286736,
+   "sha256": "134047333ed09ddb34dda5cdbab7ac153d1aecb9e19f7ec1ac30d4848a612cdc"
   }
  }
 }
