@@ -1,21 +1,21 @@
 {
- "codigo": 81,
- "version": "2.76",
+ "codigo": 82,
+ "version": "2.77",
  "notas": [
-  "Los paquetes ahora son enormes y están en 3D: gíralos, agítalos, apriétalos, rásgalos o córtalos con el dedo",
-  "Cada tipo de paquete tiene su propio sonido, suave para no tapar la música",
-  "Las aperturas siguen con la misma luz y volumen del paquete"
+  "Al quedarte sin paquetes ya no se queda uno flotando",
+  "Los avisos del inicio pasan sin parpadeos",
+  "Con wifi, al entrar sale un minitráiler de todo lo que puedes hacer con tus paquetes"
  ],
  "notasEn": [
-  "Packs are now huge and in 3D: spin, shake, squeeze, tear or slice them with your finger",
-  "Every type of pack has its own sound, soft enough not to cover the music",
-  "Openings keep the pack's own light and volume"
+  "When you run out of packs, none is left floating",
+  "The opening notices change without flicker",
+  "On Wi-Fi, a mini-trailer shows everything you can do with your packs"
  ],
  "apps": {
   "com.ksino.juego": {
-   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.76/KSINO.apk",
+   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.77/KSINO.apk",
    "bytes": 30360464,
-   "sha256": "29905af2be90d00427061c7221223bee429f05c20d87ef198cb80a2bd6c7ff07"
+   "sha256": "861f7376f758731e0881c4d1d3495c778640cc431a54451470d7327c5a857f43"
   }
  }
 }
