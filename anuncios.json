@@ -1,6 +1,25 @@
 {
  "anuncios": [
   {
+   "id": "ig-abierto",
+   "img": "ig1.webp",
+   "f": "#2c1440",
+   "y": 68,
+   "hasta": "2027-01-31T06:00:00Z",
+   "es": {
+    "corto": "Ya tenemos Instagram",
+    "tit": "Ya estamos en Instagram",
+    "txt": "Búscanos como @kleptomancia.app. Ahí van las fotos de Klepto y sus amigos, memes y lo que se viene en el juego. ¡Síguenos, esto apenas empieza!",
+    "alt": "Cascabel y Enamorado señalan la cuenta @kleptomancia.app"
+   },
+   "en": {
+    "corto": "We are on Instagram",
+    "tit": "We are now on Instagram",
+    "txt": "Find us as @kleptomancia.app. Photos of Klepto and friends, memes and what is coming to the game. Follow us, this is just getting started!",
+    "alt": "Jingle and Lovestruck point at the account @kleptomancia.app"
+   }
+  },
+  {
    "id": "269-nombre",
    "img": "kan1.webp",
    "f": "#4a1230",
