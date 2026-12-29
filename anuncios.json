@@ -20,6 +20,70 @@
    }
   },
   {
+   "id": "288-liston",
+   "img": "an-listo.webp",
+   "f": "#8c1424",
+   "y": 62,
+   "ve": "sobres",
+   "min": "2.88",
+   "es": {
+    "corto": "Este listón ya avisa",
+    "tit": "Todo lo que te espera, en un listón",
+    "txt": "El listón rojo ahora te dice qué puedes hacer hoy: premios sin reclamar, visitas, puestos abiertos, desafíos y subastas. Tócalo y verás la lista completa. Cada aviso te lleva a su lugar.",
+    "alt": "El Corsario, Filo y Cascabel sobre un fondo rojo",
+    "boton": "Ver mis paquetes"
+   },
+   "en": {
+    "corto": "This ribbon keeps track",
+    "tit": "Everything waiting for you, in one ribbon",
+    "txt": "The red ribbon now tells you what you can do today: unclaimed prizes, visits, open stalls, challenges and auctions. Tap it to see the full list. Each notice takes you where you need to go.",
+    "alt": "The Corsair, the night merchant and Jingle on a red background",
+    "boton": "See my packs"
+   }
+  },
+  {
+   "id": "288-gente",
+   "img": "an-gente.webp",
+   "f": "#2c1c64",
+   "y": 66,
+   "ve": "tienda",
+   "min": "2.88",
+   "es": {
+    "corto": "Ya vienen de pie",
+    "tit": "Tus visitas ahora son de cuerpo completo",
+    "txt": "El Maestro de ceremonias, Tercer ojo, el Vigía estelar y los tenderos de la noche se mueven, hacen gestos y mueven la cola. Todos con dibujo nuevo.",
+    "alt": "Filo, el Maestro de ceremonias y Tercer ojo",
+    "boton": "Ir a la Tienda"
+   },
+   "en": {
+    "corto": "Now standing up",
+    "tit": "Your visitors, now head to tail",
+    "txt": "The Master of Ceremonies, Third Eye, the Stargazer and the night merchants move, gesture and swish their tails. All with new art.",
+    "alt": "The night merchant, the Master of Ceremonies and Third Eye",
+    "boton": "Go to the Shop"
+   }
+  },
+  {
+   "id": "288-intro",
+   "img": "an-intro.webp",
+   "f": "#1c1430",
+   "y": 74,
+   "min": "2.88",
+   "hasta": "2027-01-15T06:00:00Z",
+   "es": {
+    "corto": "Klepto corre otra vez",
+    "tit": "Una persecución nueva al abrir el juego",
+    "txt": "Medio juego viene detrás de Klepto, y cambia con cada temporada. Fíjate bien en las sombras del fondo: hay una que todavía no conoces.",
+    "alt": "Klepto huye de una multitud de comodines y de unas sombras"
+   },
+   "en": {
+    "corto": "Klepto is on the run",
+    "tit": "A new chase when you open the game",
+    "txt": "Half the game is after Klepto, and it changes with every season. Take a good look at the shadows in the back: there is one you have not met yet.",
+    "alt": "Klepto runs from a crowd of jokers and some shadows"
+   }
+  },
+  {
    "id": "269-nombre",
    "img": "kan1.webp",
    "f": "#4a1230",
@@ -109,52 +173,6 @@
     "txt": "In Social you can show off one card a day and sell two. Others react with their emotes. Everything comes down after two days.",
     "alt": "The community wall",
     "boton": "Go to Social"
-   }
-  },
-  {
-   "id": "269-tienda",
-   "img": "kan5.webp",
-   "f": "#3a1c12",
-   "y": 60,
-   "ve": "tienda",
-   "min": "2.69",
-   "hasta": "2027-03-15T06:00:00Z",
-   "es": {
-    "corto": "Tienda más amplia",
-    "tit": "La Tienda respira",
-    "txt": "Los paquetes se ven más grandes, con su precio a la vista. En Canjes está tu tarjeta de lealtad.",
-    "alt": "El puesto de la Tienda",
-    "boton": "Ir a la Tienda"
-   },
-   "en": {
-    "corto": "Roomier Shop",
-    "tit": "The Shop has room to breathe",
-    "txt": "Packs look bigger, with prices in plain sight. Trade-ins holds your loyalty card.",
-    "alt": "The Shop stall",
-    "boton": "Go to the Shop"
-   }
-  },
-  {
-   "id": "269-emotes",
-   "img": "kan6.webp",
-   "f": "#1c1048",
-   "y": 30,
-   "ve": "tienda",
-   "min": "2.69",
-   "hasta": "2027-03-15T06:00:00Z",
-   "es": {
-    "corto": "Emotes con vida",
-    "tit": "Tus emotes ya se mueven",
-    "txt": "Los 34 tienen su propia animación, en todas sus ediciones.",
-    "alt": "Emotes en movimiento",
-    "boton": "Ir a la Tienda"
-   },
-   "en": {
-    "corto": "Living emotes",
-    "tit": "Your emotes now move",
-    "txt": "All 34 have their own animation, in every edition.",
-    "alt": "Emotes in motion",
-    "boton": "Go to the Shop"
    }
   },
   {
