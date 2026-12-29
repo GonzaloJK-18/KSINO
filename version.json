@@ -1,19 +1,37 @@
 {
- "codigo": 84,
- "version": "2.79",
+ "codigo": 93,
+ "version": "2.88",
  "notas": [
-  "Corregido: los rituales ya cuentan cuando abres todos los paquetes juntos",
-  "Las lecturas del tarot también pueden salir al abrir todos juntos"
+  "Cascabel atiende el puesto de la noche en Navidad: dale una repetida y te da un regalo",
+  "Una visita nueva: el Rey de hielo congela tu carta y al día siguiente sale en una edición mejor",
+  "El listón rojo ya te dice qué te espera hoy, con su lista de Pendientes",
+  "Pestaña nueva en la Tienda: canjea códigos de regalo",
+  "Las visitas y los tenderos ahora salen de cuerpo completo y se mueven",
+  "Tu dinero ahora es un costal que se llena y se vacía, con el número al lado",
+  "Los tenderos se asoman y te hacen señas cuando su puesto está abierto",
+  "Persecución nueva al abrir el juego",
+  "Los anuncios se actualizan solos, sin cerrar el juego",
+  "Arreglos en el perfil y en varios puestos",
+  "Esta versión pesa más: 69 MB. Mejor bájala con wifi"
  ],
  "notasEn": [
-  "Fixed: rituals now count when you open all packs at once",
-  "Tarot readings can also appear when opening all packs at once"
+  "Jingle runs the night stall at Christmas: hand over a duplicate and get a present",
+  "A new visitor: the Ice King freezes your card, and the next day it comes out in a better edition",
+  "The red ribbon now tells you what is waiting for you today, with its own To do list",
+  "New Shop tab: redeem gift codes",
+  "Visitors and merchants now appear full body, and they move",
+  "Your money is now a pouch that fills and empties, with the number beside it",
+  "Merchants peek in and wave at you when their stall is open",
+  "A new chase when you open the game",
+  "News now refreshes by itself, without closing the game",
+  "Fixes in the profile and in several stalls",
+  "This version is bigger: 69 MB. Better on wifi"
  ],
  "apps": {
   "com.ksino.juego": {
-   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.79/KSINO.apk",
-   "bytes": 31936507,
-   "sha256": "4e98fbf72c74b88d0682a25c39701751141c6b994d796e1d8e3da8ab4aee468c"
+   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.88/KSINO.apk",
+   "bytes": 69041633,
+   "sha256": "f11116990825f1e00c0fd8d8fc767fe4bd9f0ac2b0a9ba85f17aa5ab54c1256f"
   }
  }
 }
