@@ -1,6 +1,29 @@
 {
  "anuncios": [
   {
+   "id": "289-perdon",
+   "img": "an-ups.webp",
+   "f": "#1c1826",
+   "y": 60,
+   "ve": "tienda",
+   "min": "2.89",
+   "hasta": "2027-02-01T06:00:00Z",
+   "es": {
+    "corto": "Perdón por el error",
+    "tit": "Nos equivocamos feo",
+    "txt": "Al sacar todas las cartas, un botón vendía ediciones que todavía no tenías. Ya está corregido: ahora dicen Edición nueva y no se pueden vender por accidente. Escribe UPSKLEPTO en Tienda, Códigos: te regalamos tres cartas con edición. Vale hasta el 31 de enero.",
+    "alt": "Klepto sale de un bote de basura con cartas en la boca",
+    "boton": "Ir a la Tienda"
+   },
+   "en": {
+    "corto": "Sorry about the bug",
+    "tit": "We really messed up",
+    "txt": "When you revealed all your cards, a button was selling editions you did not own yet. It is fixed: they now say New edition and cannot be sold by accident. Enter UPSKLEPTO in Shop, Codes: we are giving you three cards with editions. Valid until January 31.",
+    "alt": "Klepto comes out of a trash can with cards in his mouth",
+    "boton": "Go to the Shop"
+   }
+  },
+  {
    "id": "ig-abierto",
    "img": "ig1.webp",
    "f": "#2c1440",
