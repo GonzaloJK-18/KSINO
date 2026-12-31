@@ -1,6 +1,7 @@
 {
- "id": "entre-amigos",
- "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/trailer-entre-amigos.mp4",
- "bytes": 10599539,
- "sha256": "d1d0279ee0bb39251d5bd88cb1fb342abfbac498177e67da357f5705f2e50c31"
+ "id": "tiktok-1",
+ "fin": 1801375200000,
+ "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/trailer-tiktok.mp4",
+ "bytes": 3354095,
+ "sha256": "c352a514926d0a8ffb0318878776394815ad4c3fc76be5c0391100da4f3abb1c"
 }
