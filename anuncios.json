@@ -1,6 +1,25 @@
 {
  "anuncios": [
   {
+   "id": "tt-abierto",
+   "img": "tt1.webp",
+   "f": "#4a1230",
+   "y": 66,
+   "hasta": "2027-01-31T06:00:00Z",
+   "es": {
+    "corto": "Ya tenemos TikTok",
+    "tit": "Ya estamos en TikTok",
+    "txt": "Búscanos como @kleptomancia.app. Ahí van secretos del juego, aperturas de paquetes y novedades. Hay cosas que Klepto no te ha contado. ¡Síguenos!",
+    "alt": "Tres teléfonos con videos del juego, Cascabel, Enamorado y la cuenta @kleptomancia.app"
+   },
+   "en": {
+    "corto": "We are on TikTok",
+    "tit": "We are now on TikTok",
+    "txt": "Find us as @kleptomancia.app. Game secrets, pack openings and news, in Spanish for now. There are things Klepto has not told you. Follow us!",
+    "alt": "Three phones with game videos, Jingle, Lovestruck and the account @kleptomancia.app"
+   }
+  },
+  {
    "id": "289-perdon",
    "img": "an-ups.webp",
    "f": "#1c1826",
