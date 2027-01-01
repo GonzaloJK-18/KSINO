@@ -242,7 +242,7 @@
   },
   {
    "id": "250-regalo",
-   "img": "regalo-3.webp",
+   "img": "regalo-4.webp",
    "f": "#1d3a7a",
    "y": 44,
    "ve": "tienda",
@@ -252,14 +252,14 @@
     "corto": "Hay un regalo para ti",
     "tit": "Tu regalo de Navidad",
     "txt": "Te está esperando en la Tienda. Es gratis, uno por jugador, y sus 3 cartas vienen con buena edición. Y vuelve a pasar en Año Nuevo.",
-    "alt": "Tres paquetes de regalo de Navidad",
+    "alt": "Un regalo rojo con moño dorado",
     "boton": "Ir por mi regalo"
    },
    "en": {
     "corto": "There's a gift for you",
     "tit": "Your Christmas gift",
     "txt": "It's waiting for you in the Shop. It's free, one per player, and its 3 cards come in a good edition. And stop by again at New Year's.",
-    "alt": "Three Christmas gift packs",
+    "alt": "A red gift with a golden bow",
     "boton": "Get my gift"
    }
   }
