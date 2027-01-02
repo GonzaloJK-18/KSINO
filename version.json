@@ -1,25 +1,35 @@
 {
- "codigo": 94,
- "version": "2.89",
+ "codigo": 95,
+ "version": "2.90",
  "notas": [
-  "Error grave corregido: al sacar todas las cartas, el botón Vender podía llevarse ediciones que no tenías. Ahora dicen Edición nueva y no se venden",
-  "Las repetidas con edición piden confirmar, y en la Colección se venden aparte de las normales",
-  "El juego te avisa antes de vender tu única copia de una edición",
-  "Para compensar: escribe UPSKLEPTO en Tienda, Códigos, y recibe tres cartas con edición. Vale hasta el 31 de enero",
-  "Pesa 69 MB. Mejor bájala con wifi"
+  "Todo el juego estrena imagen: cromos, paquetes, reversos, baraja y baratijas dibujados otra vez. Tu colección sigue completa",
+  "Cada cromo lleva su número en la esquina, del 001 al 144, y las cartas tienen textura y canto",
+  "Menú nuevo: toca tu imagen y ahí están tu perfil, tus amigos y tus notificaciones",
+  "Ahora ves qué amigos están en línea y los invitas con un toque. Si no quieres que te vean, lo apagas ahí mismo",
+  "Los tenderos ya tienen días fijos: miércoles y jueves por la noche, y todo el fin de semana",
+  "Corregido: el tendero que se asoma ya no se queda pegado en la pantalla",
+  "También puedes acariciarlos",
+  "Los menús se acomodan mejor en pantallas chicas",
+  "El juego va más fluido",
+  "Pesa 118 MB, porque ya trae lo que viene: cada cosa se abre sola en su día. Mejor bájala con wifi"
  ],
  "notasEn": [
-  "Serious bug fixed: when revealing all your cards, the Sell button could take editions you did not own. They now say New edition and cannot be sold",
-  "Duplicates with editions ask you to confirm, and in the Collection they sell separately from plain ones",
-  "The game warns you before selling your only copy of an edition",
-  "To make up for it: enter UPSKLEPTO in Shop, Codes, and get three cards with editions. Valid until January 31",
-  "It is 69 MB. Better on wifi"
+  "The whole game has a new look: stickers, packs, card backs, deck and trinkets, all drawn again. Your collection is still complete",
+  "Every sticker has its number in the corner, 001 to 144, and cards have texture and a real edge",
+  "New menu: tap your picture to find your profile, your friends and your notifications",
+  "See which friends are online and invite them with one tap. If you would rather not be seen, turn it off right there",
+  "Merchants now have fixed days: Wednesday and Thursday nights, and the whole weekend",
+  "Fixed: the merchant peeking in no longer gets stuck on screen",
+  "You can pet them, too",
+  "Menus fit small screens better",
+  "The game runs smoother",
+  "It is 118 MB because it already holds what is coming: everything opens by itself on its day. Better on wifi"
  ],
  "apps": {
   "com.ksino.juego": {
-   "url": "https://raw.githubusercontent.com/GonzaloJK-18/KSINO/versiones/2.89/KSINO.apk",
-   "bytes": 69086757,
-   "sha256": "a463c3bafc5247ca20d8e0897c3bfd336275c2edc23190f41f83b9676439ea54"
+   "url": "https://github.com/GonzaloJK-18/KSINO/releases/download/2.90/KSINO.apk",
+   "bytes": 118151798,
+   "sha256": "0fe737c3fd9c6309f5b787bb1da9f371fbb60ea600c4e039ee56b3ad8c21ac8c"
   }
  }
 }

@@ -149,24 +149,24 @@
    }
   },
   {
-   "id": "269-arte",
+   "id": "290-arte",
    "img": "kan2.webp",
    "f": "#1c1048",
    "y": 40,
    "ve": "album",
-   "min": "2.69",
+   "min": "2.90",
    "hasta": "2027-03-15T06:00:00Z",
    "es": {
     "corto": "Todo con arte nuevo",
     "tit": "Cada carta, dibujada otra vez",
-    "txt": "Comodines, tarot, planetas, espectrales, vales y paquetes. Son las mismas cartas que ya tenías, con otra ropa.",
-    "alt": "Cartas con el arte nuevo",
+    "txt": "Cromos, arcanos, mundos, embrujos, baratijas y paquetes. Son las mismas cartas que ya tenías, con otra ropa.",
+    "alt": "Cromos con el arte nuevo",
     "boton": "Ver mi colección"
    },
    "en": {
     "corto": "All-new art",
     "tit": "Every card, drawn again",
-    "txt": "Jokers, tarot, planets, spectrals, vouchers and packs. The same cards you already had, dressed differently.",
+    "txt": "Stickers, arcana, worlds, hauntings, trinkets and packs. The same cards you already had, dressed differently.",
     "alt": "Cards with the new art",
     "boton": "See my collection"
    }
